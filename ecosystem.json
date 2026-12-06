@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.3",
+ "version": "2026-12-06.4",
  "programs": [
   {
    "id": "krisflyer",
@@ -872,7 +872,22 @@
    "perks": "Unlimited lounge access (primary + add-on), golf, 1:1 flights on SmartBuy.",
    "eligibility": "Invite only; typically ₹30L+ income or ₹10L+ annual card spend.",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card-metal-edition",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 300000,
+    "relationship": [
+     "hdfc-imperia"
+    ],
+    "upgradeFrom": [
+     "hdfc-regalia-gold",
+     "hdfc-dcb-metal",
+     "hdfc-diners-privilege",
+     "hdfc-biz-black",
+     "hdfc-marriott"
+    ],
+    "upgradeSpend": 800000,
+    "note": "Invite only. Common paths: Imperia relationship, or upgrade after ₹8-10L+ a year on Diners Black / Regalia Gold."
+   }
   },
   {
    "id": "hdfc-dcb-metal",
@@ -945,7 +960,20 @@
    "perks": "Unlimited lounges, monthly ₹1.5L milestone vouchers. Diners acceptance is weaker abroad.",
    "eligibility": "₹1.75L+/month salary or ₹21L+ ITR (verify).",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black-metal-edition",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 175000,
+    "upgradeFrom": [
+     "hdfc-regalia-gold",
+     "hdfc-diners-privilege",
+     "hdfc-millennia"
+    ],
+    "upgradeSpend": 500000,
+    "relationship": [
+     "hdfc-imperia",
+     "hdfc-preferred"
+    ]
+   }
   },
   {
    "id": "hdfc-regalia-gold",
@@ -1008,7 +1036,22 @@
    "forexMarkupPct": 2.0,
    "perks": "Lounge access, quarterly spend vouchers.",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 100000,
+    "upgradeFrom": [
+     "hdfc-millennia",
+     "hdfc-moneyback-plus",
+     "hdfc-freedom",
+     "hdfc-pixel-play"
+    ],
+    "upgradeSpend": 300000,
+    "relationship": [
+     "hdfc-preferred",
+     "hdfc-imperia"
+    ],
+    "freeOffers": "Often lifetime free via the bank's app (pre-approved), Paisabazaar or a branch for existing customers. Ask before paying."
+   }
   },
   {
    "id": "axis-atlas",
@@ -1075,7 +1118,20 @@
    "perks": "Lounge access by tier.",
    "notes": "Transfer ratios cut from 1 Jan 2027 and annual fee doubles to ₹10,000 from 1 Jul 2027 (announced).",
    "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 100000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 300000,
+    "upgradeFrom": [
+     "axis-privilege",
+     "axis-select"
+    ],
+    "relationship": [
+     "axis-priority",
+     "axis-burgundy"
+    ]
+   }
   },
   {
    "id": "axis-magnus-burgundy",
@@ -1120,7 +1176,15 @@
    "forexMarkupPct": 2.0,
    "eligibility": "Axis Burgundy relationship (high balance).",
    "source": "https://www.axisbank.com/retail/cards/credit-card/magnus-for-burgundy",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 0,
+    "relationship": [
+     "axis-burgundy",
+     "axis-burgundy-private"
+    ],
+    "relationshipOnly": true
+   }
   },
   {
    "id": "amex-plat-travel",
@@ -1167,7 +1231,12 @@
    "forexMarkupPct": 3.5,
    "notes": "₹1.9L milestone removed and ₹7L milestone cut from 10 Sep 2026; lounge access now needs spend.",
    "source": "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cities": "Amex issues only in select cities (metros and large cities).",
+    "freeOffers": "Amex often waives the first-year fee via referral or offers; referral also gives bonus MR."
+   }
   },
   {
    "id": "amex-mrcc",
@@ -1208,7 +1277,12 @@
    ],
    "notes": "Fee and waiver figures need checking.",
    "source": "https://www.americanexpress.com/in/credit-cards/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 40000,
+    "cities": "Amex issues only in select cities.",
+    "freeOffers": "Amex often waives the first-year fee via referral or offers; referral also gives bonus MR."
+   }
   },
   {
    "id": "hsbc-travelone",
@@ -1259,7 +1333,13 @@
    ],
    "forexMarkupPct": 3.5,
    "source": "https://www.hsbc.co.in/credit-cards/products/travelone/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 70000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 200000,
+    "cities": "HSBC issues only in select cities."
+   }
   },
   {
    "id": "icici-emeralde-pvt",
@@ -1310,7 +1390,15 @@
    "inviteOnly": true,
    "forexMarkupPct": 2.0,
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-private-metal-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 0,
+    "relationship": [
+     "icici-private",
+     "icici-wealth"
+    ],
+    "relationshipOnly": true
+   }
   },
   {
    "id": "hdfc-marriott",
@@ -1369,7 +1457,10 @@
    "forexMarkupPct": 3.5,
    "perks": "Free night award each year on renewal (worth ~₹15,000 if used well).",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/marriott-bonvoy-hdfc-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 100000
+   }
   },
   {
    "id": "sbi-cashback",
@@ -1426,7 +1517,12 @@
    ],
    "notes": "5% only when paid online (apps/websites). Dining/grocery 5% assumes online orders.",
    "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/cashback-sbi-card.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 30000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "icici-amazon-pay",
@@ -1465,7 +1561,11 @@
    ],
    "forexMarkupPct": 1.99,
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "freeOffers": "Lifetime free; pre-approved offers appear in the Amazon app."
+   }
   },
   {
    "id": "axis-flipkart",
@@ -1523,7 +1623,13 @@
     }
    ],
    "source": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axisbank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000,
+    "freeOffers": "Pre-approved offers in the Flipkart app."
+   }
   },
   {
    "id": "hdfc-swiggy",
@@ -1585,7 +1691,12 @@
     }
    ],
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hsbc-liveplus",
@@ -1635,7 +1746,13 @@
     }
    ],
    "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 35000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 100000,
+    "cities": "HSBC issues only in select cities."
+   }
   },
   {
    "id": "axis-airtel",
@@ -1697,7 +1814,12 @@
     }
    ],
    "source": "https://www.axisbank.com/retail/cards/credit-card/airtel-axis-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "tata-neu-infinity",
@@ -1741,7 +1863,12 @@
    "forexMarkupPct": 2.0,
    "perks": "RuPay variant earns on UPI.",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "scapia-federal",
@@ -1783,7 +1910,12 @@
    "perks": "Zero forex markup; lounge access with monthly spend.",
    "notes": "Coins only redeem for travel booked on Scapia. Verify current earn rates.",
    "source": "https://scapia.cards/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "fdBacked": true,
+    "freeOffers": "Lifetime free; FD-backed option if income is low."
+   }
   },
   {
    "id": "hdfc-millennia",
@@ -1832,7 +1964,13 @@
     }
    ],
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/millennia-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 35000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 100000,
+    "freeOffers": "Often lifetime free via the bank's app (pre-approved), Paisabazaar or a branch for existing customers. Ask before paying."
+   }
   },
   {
    "id": "hdfc-moneyback-plus",
@@ -1881,7 +2019,12 @@
     }
    ],
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/moneyback-plus",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hdfc-diners-privilege",
@@ -1930,7 +2073,15 @@
    ],
    "forexMarkupPct": 2.0,
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-privilege",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 70000,
+    "upgradeFrom": [
+     "hdfc-millennia",
+     "hdfc-moneyback-plus"
+    ],
+    "upgradeSpend": 200000
+   }
   },
   {
    "id": "hdfc-indianoil",
@@ -1988,7 +2139,12 @@
     }
    ],
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/indianoil-hdfc-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hdfc-6e-xl",
@@ -2036,7 +2192,10 @@
    ],
    "notes": "Travel 5% applies to IndiGo bookings only.",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/6e-rewards-xl-indigo-hdfc-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000
+   }
   },
   {
    "id": "tata-neu-plus",
@@ -2078,7 +2237,12 @@
     }
    ],
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "sbi-simplyclick",
@@ -2142,7 +2306,12 @@
     }
    ],
    "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/simplyclick-sbi-card.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "sbi-simplysave",
@@ -2191,7 +2360,12 @@
     }
    ],
    "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/simplysave-sbi-card.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "sbi-prime",
@@ -2254,7 +2428,10 @@
     }
    ],
    "source": "https://www.sbicard.com/en/personal/credit-cards/rewards/sbi-card-prime.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "sbi-elite",
@@ -2321,7 +2498,18 @@
    ],
    "forexMarkupPct": 1.99,
    "source": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 60000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000,
+    "upgradeFrom": [
+     "sbi-prime",
+     "sbi-simplyclick",
+     "sbi-simplysave"
+    ],
+    "upgradeSpend": 300000
+   }
   },
   {
    "id": "sbi-miles-elite",
@@ -2374,7 +2562,10 @@
    "forexMarkupPct": 1.99,
    "notes": "Transfer partners and ratios need checking.",
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/sbi-card-miles-elite.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "sbi-bpcl-octane",
@@ -2434,7 +2625,12 @@
     }
    ],
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "air-india-sbi-signature",
@@ -2475,7 +2671,10 @@
    ],
    "notes": "Rewards on Air India bookings were cut; verify current rate.",
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/air-india-sbi-signature-credit-card.page",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "icici-coral",
@@ -2515,7 +2714,12 @@
     }
    ],
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/coral-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "icici-rubyx",
@@ -2564,7 +2768,15 @@
    ],
    "forexMarkupPct": 3.5,
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/rubyx-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 60000,
+    "upgradeFrom": [
+     "icici-coral",
+     "icici-platinum"
+    ],
+    "upgradeSpend": 150000
+   }
   },
   {
    "id": "icici-sapphiro",
@@ -2613,7 +2825,15 @@
    ],
    "forexMarkupPct": 3.5,
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/sapphiro-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 100000,
+    "upgradeFrom": [
+     "icici-rubyx",
+     "icici-coral"
+    ],
+    "upgradeSpend": 300000
+   }
   },
   {
    "id": "icici-hpcl-super-saver",
@@ -2671,7 +2891,12 @@
     }
    ],
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/hpcl-super-saver-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "axis-magnus",
@@ -2713,7 +2938,15 @@
    "forexMarkupPct": 2.0,
    "notes": "Devalued twice; the Burgundy variant transfers at a better 5:4.",
    "source": "https://www.axisbank.com/retail/cards/credit-card/magnus-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 200000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 500000,
+    "relationship": [
+     "axis-burgundy"
+    ]
+   }
   },
   {
    "id": "axis-horizon",
@@ -2761,7 +2994,12 @@
    ],
    "notes": "Launched 2025. Verify rates and transfer groups.",
    "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-horizon-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 60000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000
+   }
   },
   {
    "id": "axis-ace",
@@ -2817,7 +3055,12 @@
     }
    ],
    "source": "https://www.axisbank.com/retail/cards/credit-card/ace-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "axis-select",
@@ -2866,7 +3109,13 @@
    ],
    "notes": "Earn structure approximate; verify.",
    "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-select-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000,
+    "freeOffers": "Often lifetime free via the bank's app (pre-approved), Paisabazaar or a branch for existing customers. Ask before paying."
+   }
   },
   {
    "id": "amex-gold-charge",
@@ -2905,7 +3154,12 @@
     }
    ],
    "source": "https://www.americanexpress.com/in/charge-cards/gold-card/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cities": "Amex issues only in select cities.",
+    "freeOffers": "Amex often waives the first-year fee via referral or offers; referral also gives bonus MR."
+   }
   },
   {
    "id": "amex-platinum-charge",
@@ -2939,7 +3193,12 @@
    "perks": "Hotel elite status, lounge access, Taj/Marriott benefits.",
    "eligibility": "High income; fee only pays off with heavy use of hotel benefits.",
    "source": "https://www.americanexpress.com/in/charge-cards/the-platinum-card/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 200000,
+    "cities": "Amex issues only in select cities.",
+    "note": "Approval depends on overall profile; often after an existing Amex."
+   }
   },
   {
    "id": "myntra-kotak",
@@ -2995,7 +3254,12 @@
     }
    ],
    "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/myntra-kotak-credit-card.html",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "idfc-first-wealth",
@@ -3036,7 +3300,18 @@
    "forexMarkupPct": 1.5,
    "notes": "Several changes in 2026; verify.",
    "source": "https://www.idfcfirstbank.com/credit-card/wealth",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 150000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 300000,
+    "upgradeFrom": [
+     "idfc-first-select",
+     "idfc-first-millennia",
+     "idfc-first-classic"
+    ],
+    "upgradeSpend": 300000
+   }
   },
   {
    "id": "idfc-first-select",
@@ -3077,7 +3352,17 @@
    "forexMarkupPct": 1.99,
    "notes": "Several changes in 2026; verify.",
    "source": "https://www.idfcfirstbank.com/credit-card/select",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 60000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000,
+    "upgradeFrom": [
+     "idfc-first-millennia",
+     "idfc-first-classic"
+    ],
+    "upgradeSpend": 200000
+   }
   },
   {
    "id": "indusind-tiger",
@@ -3111,7 +3396,13 @@
    "forexMarkupPct": 1.5,
    "notes": "Points move to Air India 1:1 (2026). Earn rate approximate.",
    "source": "https://www.indusind.com/in/en/personal/cards/credit-card/tiger-credit-card.html",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000,
+    "freeOffers": "Lifetime free."
+   }
   },
   {
    "id": "yes-marquee",
@@ -3158,7 +3449,13 @@
    ],
    "forexMarkupPct": 1.0,
    "source": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards/yes-bank-marquee-credit-card",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 150000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 400000,
+    "freeOffers": "Has been offered lifetime free via card-on-card and partner campaigns."
+   }
   },
   {
    "id": "hsbc-premier",
@@ -3193,7 +3490,14 @@
    "eligibility": "HSBC Premier relationship.",
    "forexMarkupPct": 0.99,
    "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 0,
+    "relationship": [
+     "hsbc-premier"
+    ],
+    "relationshipOnly": true
+   }
   },
   {
    "id": "sc-ultimate",
@@ -3233,7 +3537,10 @@
    ],
    "forexMarkupPct": 2.0,
    "source": "https://www.sc.com/in/credit-cards/ultimate/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "sc-smart",
@@ -3291,7 +3598,12 @@
     }
    ],
    "source": "https://www.sc.com/in/credit-cards/smart/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "bobcard-eterna",
@@ -3344,7 +3656,10 @@
    ],
    "forexMarkupPct": 2.0,
    "source": "https://www.bobcard.co.in/credit-card-types/eterna",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000
+   }
   },
   {
    "id": "onecard",
@@ -3384,7 +3699,13 @@
    "forexMarkupPct": 1.0,
    "notes": "5X goes to your top 2 spend categories each month; modelled as dining + online.",
    "source": "https://www.getonecard.app/",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "fdBacked": true,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "amex-plat-reserve",
@@ -3429,7 +3750,12 @@
    "source": "https://www.americanexpress.com/in/credit-cards/platinum-reserve-credit-card/",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 1000000
+   "feeWaiverSpend": 1000000,
+   "access": {
+    "minIncome": 50000,
+    "cities": "Amex issues only in select cities.",
+    "freeOffers": "Amex often waives the first-year fee via referral or offers; referral also gives bonus MR."
+   }
   },
   {
    "id": "amex-smartearn",
@@ -3454,7 +3780,8 @@
      ],
      "pts": 10,
      "per": 50,
-     "label": "10X on Amazon, Flipkart, Swiggy, Uber… (capped)"
+     "label": "10X on Flipkart, Uber, Zomato… (≈500 MR a month cap)",
+     "cap": "c0"
     },
     {
      "cats": [
@@ -3470,7 +3797,12 @@
      "label": "No rewards"
     }
    ],
-   "caps": [],
+   "caps": [
+    {
+     "id": "c0",
+     "pointsPerMonth": 500
+    }
+   ],
    "milestones": [],
    "joiningBonusPoints": 0,
    "forexMarkupPct": 3.5,
@@ -3479,7 +3811,11 @@
    "source": "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 40000
+   "feeWaiverSpend": 40000,
+   "access": {
+    "minIncome": 40000,
+    "cities": "Amex issues only in select cities."
+   }
   },
   {
    "id": "axis-privilege",
@@ -3525,7 +3861,17 @@
    "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 500000
+   "feeWaiverSpend": 500000,
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000,
+    "relationship": [
+     "axis-priority",
+     "axis-burgundy"
+    ],
+    "freeOffers": "Axis often offers Privilege lifetime free (pre-approved / no-fee campaigns)."
+   }
   },
   {
    "id": "axis-reserve",
@@ -3565,7 +3911,14 @@
    "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-reserve-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 3500000
+   "feeWaiverSpend": 3500000,
+   "access": {
+    "minIncome": 500000,
+    "relationship": [
+     "axis-burgundy-private"
+    ],
+    "relationshipOnly": true
+   }
   },
   {
    "id": "axis-myzone",
@@ -3604,7 +3957,12 @@
    "notes": "Mainly Swiggy/movie discounts, not modelled.",
    "source": "https://www.axisbank.com/retail/cards/credit-card/my-zone-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "axis-indianoil",
@@ -3666,7 +4024,12 @@
    "source": "https://www.axisbank.com/retail/cards/credit-card/indianoil-axis-bank-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 350000
+   "feeWaiverSpend": 350000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "axis-rewards",
@@ -3715,7 +4078,12 @@
    "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-rewards-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 200000
+   "feeWaiverSpend": 200000,
+   "access": {
+    "minIncome": 35000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hdfc-biz-black",
@@ -3781,7 +4149,11 @@
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/bizblack-metal-edition-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 750000
+   "feeWaiverSpend": 750000,
+   "access": {
+    "minIncome": 250000,
+    "note": "Business owners: ITR ≈₹30L+ (verify)."
+   }
   },
   {
    "id": "hdfc-biz-power",
@@ -3847,7 +4219,10 @@
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/bizpower-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 400000
+   "feeWaiverSpend": 400000,
+   "access": {
+    "minIncome": 50000
+   }
   },
   {
    "id": "hdfc-pixel-play",
@@ -3900,7 +4275,12 @@
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/pixel-play",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 100000
+   "feeWaiverSpend": 100000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hdfc-irctc",
@@ -3948,7 +4328,12 @@
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/irctc-hdfc-bank-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 150000
+   "feeWaiverSpend": 150000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hdfc-6e",
@@ -4002,7 +4387,12 @@
    "notes": "",
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/6e-rewards-indigo-hdfc-bank-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hdfc-freedom",
@@ -4059,7 +4449,12 @@
    "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/freedom-card-new",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 50000
+   "feeWaiverSpend": 50000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "icici-emeralde",
@@ -4106,7 +4501,13 @@
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 1500000
+   "feeWaiverSpend": 1500000,
+   "access": {
+    "minIncome": 250000,
+    "relationship": [
+     "icici-wealth"
+    ]
+   }
   },
   {
    "id": "icici-platinum",
@@ -4142,7 +4543,12 @@
    "notes": "",
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/platinum-chip-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "mmt-icici-signature",
@@ -4187,7 +4593,10 @@
    "notes": "",
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/makemytrip-signature-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000
+   }
   },
   {
    "id": "icici-adani-one-signature",
@@ -4241,7 +4650,10 @@
    "notes": "",
    "source": "https://www.icicibank.com/personal-banking/cards/credit-card/adani-one-signature-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "sbi-aurum",
@@ -4286,7 +4698,14 @@
    "source": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/aurum.page",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 1200000
+   "feeWaiverSpend": 1200000,
+   "access": {
+    "minIncome": 250000,
+    "upgradeFrom": [
+     "sbi-elite"
+    ],
+    "upgradeSpend": 800000
+   }
   },
   {
    "id": "sbi-miles",
@@ -4334,7 +4753,10 @@
    "notes": "",
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/sbi-card-miles-prime.page",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "air-india-sbi-platinum",
@@ -4381,7 +4803,12 @@
    "notes": "",
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/air-india-sbi-platinum-credit-card.page",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "etihad-sbi-premier",
@@ -4429,7 +4856,10 @@
    "notes": "",
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/etihad-guest-sbi-premier-credit-card.page",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "irctc-sbi-premier",
@@ -4476,7 +4906,12 @@
    "notes": "",
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/irctc-sbi-card-premier.page",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "sbi-bpcl",
@@ -4543,7 +4978,12 @@
    "source": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card.page",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 50000
+   "feeWaiverSpend": 50000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "reliance-sbi-prime",
@@ -4592,7 +5032,10 @@
    "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/reliance-sbi-card-prime.page",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 300000
+   "feeWaiverSpend": 300000,
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "flipkart-sbi",
@@ -4660,7 +5103,12 @@
    "source": "https://www.sbicard.com/",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 350000
+   "feeWaiverSpend": 350000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "kotak-league-platinum",
@@ -4699,7 +5147,12 @@
    "notes": "",
    "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "kotak-811",
@@ -4748,7 +5201,11 @@
    "notes": "",
    "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/811-dream-different-credit-card.html",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 0,
+    "fdBacked": true
+   }
   },
   {
    "id": "kotak-white",
@@ -4788,7 +5245,10 @@
    "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-credit-card.html",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 500000
+   "feeWaiverSpend": 500000,
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "kotak-indianoil",
@@ -4847,7 +5307,12 @@
    "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/indian-oil-kotak-credit-card.html",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 50000
+   "feeWaiverSpend": 50000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "idfc-first-millennia",
@@ -4893,7 +5358,12 @@
    "notes": "Several changes in 2026; verify.",
    "source": "https://www.idfcfirstbank.com/credit-card/millennia",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "idfc-first-classic",
@@ -4939,7 +5409,12 @@
    "notes": "",
    "source": "https://www.idfcfirstbank.com/credit-card/classic",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "idfc-mayura",
@@ -4977,7 +5452,13 @@
    "source": "https://www.idfcfirstbank.com/credit-card/mayura",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 1000000
+   "feeWaiverSpend": 1000000,
+   "access": {
+    "minIncome": 150000,
+    "relationship": [
+     "idfc-private"
+    ]
+   }
   },
   {
    "id": "idfc-ashva",
@@ -5015,7 +5496,10 @@
    "source": "https://www.idfcfirstbank.com/credit-card/ashva",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 500000
+   "feeWaiverSpend": 500000,
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "idfc-power-plus",
@@ -5079,7 +5563,12 @@
    "source": "https://www.idfcfirstbank.com/credit-card/power-plus",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 150000
+   "feeWaiverSpend": 150000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "indusind-legend",
@@ -5118,7 +5607,13 @@
    "notes": "",
    "source": "https://www.indusind.com/in/en/personal/cards/credit-card/legend-credit-card.html",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 100000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 200000,
+    "freeOffers": "Often lifetime free via the bank's app (pre-approved), Paisabazaar or a branch for existing customers. Ask before paying."
+   }
   },
   {
    "id": "indusind-pinnacle",
@@ -5168,7 +5663,13 @@
    "notes": "",
    "source": "https://www.indusind.com/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 150000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 300000,
+    "freeOffers": "Often lifetime free via the bank's app (pre-approved), Paisabazaar or a branch for existing customers. Ask before paying."
+   }
   },
   {
    "id": "indusind-eazydiner",
@@ -5215,7 +5716,10 @@
    "notes": "",
    "source": "https://www.indusind.com/in/en/personal/cards/credit-card/eazydiner-credit-card.html",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 50000
+   }
   },
   {
    "id": "indusind-avios",
@@ -5263,7 +5767,10 @@
    "notes": "Earn rates approximate.",
    "source": "https://www.indusind.com/",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "yes-reserv",
@@ -5316,7 +5823,13 @@
    "source": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards/yes-bank-reserv-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 300000
+   "feeWaiverSpend": 300000,
+   "access": {
+    "minIncome": 50000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 150000,
+    "freeOffers": "Often lifetime free via the bank's app (pre-approved), Paisabazaar or a branch for existing customers. Ask before paying."
+   }
   },
   {
    "id": "yes-paisasave",
@@ -5374,7 +5887,12 @@
    "source": "https://www.yesbank.in/",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 120000
+   "feeWaiverSpend": 120000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "au-zenith-plus",
@@ -5424,7 +5942,12 @@
    "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-plus-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 800000
+   "feeWaiverSpend": 800000,
+   "access": {
+    "minIncome": 150000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 300000
+   }
   },
   {
    "id": "au-altura-plus",
@@ -5480,7 +6003,12 @@
    "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 80000
+   "feeWaiverSpend": 80000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "au-ixigo",
@@ -5528,7 +6056,12 @@
    "notes": "Zero forex markup.",
    "source": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 35000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "rbl-world-safari",
@@ -5575,7 +6108,10 @@
    "notes": "Zero forex markup.",
    "source": "https://www.rblbank.com/product/credit-cards/world-safari-credit-card",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 80000
+   }
   },
   {
    "id": "rbl-shoprite",
@@ -5629,7 +6165,12 @@
    "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 150000
+   "feeWaiverSpend": 150000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "rbl-maxima-plus",
@@ -5677,7 +6218,10 @@
    "source": "https://www.rblbank.com/product/credit-cards/platinum-maxima-plus-credit-card",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 300000
+   "feeWaiverSpend": 300000,
+   "access": {
+    "minIncome": 50000
+   }
   },
   {
    "id": "sc-rewards",
@@ -5717,7 +6261,12 @@
    "source": "https://www.sc.com/in/credit-cards/rewards/",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 300000
+   "feeWaiverSpend": 300000,
+   "access": {
+    "minIncome": 35000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "sc-easemytrip",
@@ -5771,7 +6320,12 @@
    "notes": "",
    "source": "https://www.sc.com/in/credit-cards/easemytrip/",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "bobcard-premier",
@@ -5827,7 +6381,12 @@
    "source": "https://www.bobcard.co.in/credit-card-types/premier",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 350000
+   "feeWaiverSpend": 350000,
+   "access": {
+    "minIncome": 35000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "bobcard-hpcl-energie",
@@ -5891,7 +6450,12 @@
    "source": "https://www.bobcard.co.in/credit-card-types/hpcl-energie",
    "eligibility": "",
    "asOf": "2026-12-06",
-   "feeWaiverSpend": 50000
+   "feeWaiverSpend": 50000,
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   },
   {
    "id": "hsbc-visa-platinum",
@@ -5930,7 +6494,12 @@
    "notes": "Transfer partners differ from Premier; verify.",
    "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
    "eligibility": "",
-   "asOf": "2026-12-06"
+   "asOf": "2026-12-06",
+   "access": {
+    "minIncome": 25000,
+    "cardOnCard": true,
+    "cardOnCardLimit": 50000
+   }
   }
  ],
  "news": [
@@ -6034,6 +6603,8 @@
  "feeds": [
   "https://livefromalounge.com/feed/",
   "https://www.cardexpert.in/feed/",
-  "https://www.technofino.in/feed/"
+  "https://news.google.com/rss/search?q=credit+card+India+devaluation+OR+%22lifetime+free%22+OR+%22reward+points%22&hl=en-IN&gl=IN&ceid=IN:en",
+  "https://news.google.com/rss/search?q=%22credit+card%22+eligibility+OR+upgrade+OR+launch+India+bank&hl=en-IN&gl=IN&ceid=IN:en",
+  "https://www.reddit.com/r/CreditCardsIndia/new/.rss"
  ]
 }
