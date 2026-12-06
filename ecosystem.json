@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.t1055",
+ "version": "2026-12-06.t1134",
  "programs": [
   {
    "id": "krisflyer",
@@ -6572,6 +6572,45 @@
   }
  ],
  "news": [
+  {
+   "id": "hdfc-bizblack-dec26",
+   "date": "2026-12-06",
+   "title": "HDFC BizBlack Metal: tax/GST payments cut to 4 RP per ₹200 from 21 Dec 2026",
+   "summary": "Reported by several card blogs (not yet confirmed on an HDFC page): Income Tax and GST payments earn 4 RP/₹200 instead of 5 RP/₹150 and no longer count toward the ₹50,000 spend needed for 5X. The ₹5,000 voucher milestone threshold reportedly drops from ₹5L to ₹4L a quarter from Jan 2027, tax payments excluded. Catalogue rates unchanged until verified on HDFC's notice.",
+   "kind": "devaluation",
+   "cards": [
+    "hdfc-biz-black"
+   ],
+   "banks": [
+    "HDFC Bank"
+   ],
+   "url": "https://www.pickmycard.in/blog/hdfc-bizblack-metal-changes-december-2026",
+   "source": "PickMyCard, InsideFlyer, LiveFromALounge"
+  },
+  {
+   "id": "sbi-fuel-transport-fee-dec26",
+   "date": "2026-12-06",
+   "title": "SBI Card: 1% fee on fuel spends over ₹50,000 a cycle and single transport payments over ₹30,000 from 1 Dec 2026",
+   "summary": "Fuel fee applies to the whole eligible fuel spend once a cycle's total crosses ₹50,000; transport fee applies per transaction above ₹30,000. Based on the notice dated 27 Oct 2026 as reported by Outlook Money and Goodreturns.",
+   "kind": "fee",
+   "cards": [],
+   "banks": [
+    "SBI Card"
+   ],
+   "url": "https://www.outlookmoney.com/banking/sbi-credit-card-extra-fee-on-fuel-and-transport-spends-above-specified-limits-from-december-1",
+   "source": "Outlook Money, Goodreturns"
+  },
+  {
+   "id": "krisflyer-chart-conflict-dec26",
+   "date": "2026-12-06",
+   "title": "KrisFlyer India award prices: sources disagree, no chart added",
+   "summary": "Third-party tables for India–Singapore economy/business Saver miles differ and SIA's own published charts found were old, so no award chart was recorded this week (community/blog figures only).",
+   "kind": "news",
+   "cards": [],
+   "banks": [],
+   "url": "https://mainlymiles.com/2026/10/19/singapore-airlines-and-scoot-krisflyer-award-prices-by-route/",
+   "source": "MainlyMiles, CardExpress"
+  },
   {
    "id": "axis-atlas-2027",
    "date": "2026-11-20",
