@@ -12,6 +12,11 @@ changes.json = {"changes": [ ... ]}, each change one of:
 Booking sites (`sites`) are where a booking is paid (SmartBuy, Scapia app, iShop, airlines, OTAs) with per-kind earn rates
 (`earn`: [{"cards": [...], "kinds": ["FLIGHT"|"HOTEL"|"TRAIN"|"BUS"|"HOLIDAY"], "pts", "per", "cap", "label"}]). A card's own
 portal rate (e.g. Scapia's 20%) lives in the card's rules with "portal" set to the site's portal name.
+Programmes (`programs`) can carry award data for the app's "Plan a free trip" tool, set with a `program` change:
+  "chart": [{"from": "IN", "to": "SEA", "cabin": "ECONOMY", "miles": 0, "label": "saver, one way"}]  one way, per person, saver;
+     regions IN SA ME SEA EA EU NA AU AF; a band works both ways; cabin ECONOMY | PREMIUM | BUSINESS | FIRST
+  "pooling": "how family can combine points or book for each other"
+  "peaks": [{"from": "MM-dd", "to": "MM-dd", "label": "..."}]  the programme's own peak dates, if it prices by them
 Paths in "set" are dotted (access.minIncome, base.pts). Lists are replaced whole. Later changes win.
 Usage:  python3 apply_changes.py ecosystem.json changes.json   (rewrites ecosystem.json in place)
 """
