@@ -51,7 +51,7 @@ def apply(catalog, changes):
 
 def new_version():
     """Sorts after every earlier publish (the app only switches to a newer version string)."""
-    return datetime.datetime.utcnow().strftime("%Y-%m-%d.%H%M")
+    return datetime.datetime.utcnow().strftime("%Y-%m-%d.t%H%M")
 
 if __name__ == "__main__":
     eco, chg = sys.argv[1], sys.argv[2]
