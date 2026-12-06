@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.t0649",
+ "version": "2026-12-06.t0905",
  "programs": [
   {
    "id": "krisflyer",
@@ -1477,7 +1477,8 @@
      ],
      "pts": 4,
      "per": 150,
-     "label": "4 points / ₹150 (8 at Marriott hotels)"
+     "label": "4 points / ₹150 (8 at Marriott hotels)",
+     "portal": "Marriott"
     },
     {
      "cats": [
@@ -2221,7 +2222,8 @@
      ],
      "pts": 5,
      "per": 100,
-     "label": "5% on IndiGo"
+     "label": "5% on IndiGo",
+     "portal": "IndiGo"
     },
     {
      "cats": [
@@ -2707,7 +2709,8 @@
      ],
      "pts": 10,
      "per": 100,
-     "label": "Air India bookings (cut in 2025)"
+     "label": "Air India bookings (cut in 2025)",
+     "portal": "Air India"
     },
     {
      "cats": [
@@ -4357,7 +4360,8 @@
      ],
      "pts": 5,
      "per": 100,
-     "label": "5 RP / ₹100 on IRCTC train tickets"
+     "label": "5 RP / ₹100 on IRCTC train tickets",
+     "portal": "IRCTC"
     },
     {
      "cats": [
@@ -4410,7 +4414,8 @@
      ],
      "pts": 2.5,
      "per": 100,
-     "label": "2.5% on IndiGo"
+     "label": "2.5% on IndiGo",
+     "portal": "IndiGo"
     },
     {
      "cats": [
@@ -4833,7 +4838,8 @@
      ],
      "pts": 5,
      "per": 100,
-     "label": "5 RP / ₹100 on Air India (cut from 15)"
+     "label": "5 RP / ₹100 on Air India (cut from 15)",
+     "portal": "Air India"
     },
     {
      "cats": [
@@ -4886,7 +4892,8 @@
      ],
      "pts": 3,
      "per": 100,
-     "label": "3 miles / ₹100 on Etihad & forex"
+     "label": "3 miles / ₹100 on Etihad & forex",
+     "portal": "Etihad"
     },
     {
      "cats": [
@@ -4936,7 +4943,8 @@
      ],
      "pts": 10,
      "per": 125,
-     "label": "≈10% value back on IRCTC AC tickets"
+     "label": "≈10% value back on IRCTC AC tickets",
+     "portal": "IRCTC"
     },
     {
      "cats": [
@@ -6910,6 +6918,414 @@
    "cards": [],
    "link": "",
    "impact": ""
+  }
+ ],
+ "sites": [
+  {
+   "id": "scapia",
+   "name": "Scapia app",
+   "portal": "Scapia app",
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS"
+   ],
+   "currencies": [
+    "scapia-coins"
+   ],
+   "link": "https://scapia.cards/",
+   "words": [
+    "scapia"
+   ],
+   "note": "20% coins (5 coins = ₹1, so about 4%) on flights, hotels, trains and buses booked in the app. Put Scapia's flat instant discount in Discount. Coins you spend at checkout are not a saving: enter the price before coins."
+  },
+  {
+   "id": "smartbuy",
+   "name": "HDFC SmartBuy",
+   "portal": "SmartBuy",
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS",
+    "HOLIDAY"
+   ],
+   "banks": [
+    "HDFC Bank"
+   ],
+   "link": "https://offers.smartbuy.hdfcbank.com/",
+   "words": [
+    "smartbuy",
+    "smart buy"
+   ],
+   "earn": [
+    {
+     "cards": [
+      "hdfc-infinia",
+      "hdfc-dcb-metal"
+     ],
+     "kinds": [
+      "HOTEL"
+     ],
+     "pts": 50,
+     "per": 150,
+     "label": "10X on hotels",
+     "cap": "smartbuy"
+    },
+    {
+     "cards": [
+      "hdfc-infinia",
+      "hdfc-dcb-metal"
+     ],
+     "kinds": [
+      "FLIGHT",
+      "BUS",
+      "HOLIDAY"
+     ],
+     "pts": 25,
+     "per": 150,
+     "label": "5X",
+     "cap": "smartbuy"
+    },
+    {
+     "cards": [
+      "hdfc-infinia",
+      "hdfc-dcb-metal"
+     ],
+     "kinds": [
+      "TRAIN"
+     ],
+     "pts": 15,
+     "per": 150,
+     "label": "3X on trains",
+     "cap": "smartbuy"
+    },
+    {
+     "cards": [
+      "hdfc-regalia-gold",
+      "hdfc-diners-privilege"
+     ],
+     "kinds": [
+      "FLIGHT",
+      "HOTEL",
+      "BUS",
+      "HOLIDAY"
+     ],
+     "pts": 20,
+     "per": 150,
+     "label": "5X",
+     "cap": "smartbuy"
+    },
+    {
+     "cards": [
+      "hdfc-regalia-gold",
+      "hdfc-diners-privilege"
+     ],
+     "kinds": [
+      "TRAIN"
+     ],
+     "pts": 12,
+     "per": 150,
+     "label": "3X on trains",
+     "cap": "smartbuy"
+    }
+   ],
+   "note": "Bonus points are credited weeks after the booking and share one monthly SmartBuy cap. Fares come from partners (MakeMyTrip, Cleartrip, Yatra…), so check the convenience fee at checkout."
+  },
+  {
+   "id": "ishop",
+   "name": "ICICI iShop",
+   "portal": "iShop",
+   "kinds": [
+    "FLIGHT",
+    "HOTEL"
+   ],
+   "banks": [
+    "ICICI Bank"
+   ],
+   "link": "https://www.icici.bank.in/",
+   "words": [
+    "ishop",
+    "i shop",
+    "icici"
+   ],
+   "earn": [
+    {
+     "cards": [
+      "icici-emeralde-pvt"
+     ],
+     "kinds": [
+      "FLIGHT"
+     ],
+     "pts": 36,
+     "per": 200,
+     "label": "6X on flights (approx.)"
+    },
+    {
+     "cards": [
+      "icici-emeralde-pvt"
+     ],
+     "kinds": [
+      "HOTEL"
+     ],
+     "pts": 72,
+     "per": 200,
+     "label": "12X on hotels (approx.)"
+    }
+   ],
+   "note": "Multipliers vary by card and carry monthly caps; check iShop before booking."
+  },
+  {
+   "id": "traveledge",
+   "name": "Axis Travel EDGE",
+   "kinds": [
+    "FLIGHT",
+    "HOTEL"
+   ],
+   "banks": [
+    "Axis Bank"
+   ],
+   "link": "https://www.axisbank.com/",
+   "words": [
+    "travel edge",
+    "axis"
+   ],
+   "note": "Atlas and Horizon earn their travel rate here."
+  },
+  {
+   "id": "tataneu",
+   "name": "Tata Neu (Air India, Taj)",
+   "portal": "Tata Neu",
+   "kinds": [
+    "FLIGHT",
+    "HOTEL"
+   ],
+   "link": "https://www.tataneu.com/",
+   "words": [
+    "tata neu",
+    "neucoins"
+   ]
+  },
+  {
+   "id": "indigo",
+   "name": "IndiGo website / app",
+   "portal": "IndiGo",
+   "kinds": [
+    "FLIGHT"
+   ],
+   "link": "https://www.goindigo.in/",
+   "words": [
+    "indigo",
+    "goindigo"
+   ]
+  },
+  {
+   "id": "airindia",
+   "name": "Air India website / app",
+   "portal": "Air India",
+   "kinds": [
+    "FLIGHT"
+   ],
+   "link": "https://www.airindia.com/",
+   "words": [
+    "air india",
+    "airindia"
+   ]
+  },
+  {
+   "id": "airline",
+   "name": "Other airline website / app",
+   "kinds": [
+    "FLIGHT"
+   ],
+   "words": [
+    "akasa",
+    "spicejet",
+    "vistara",
+    "emirates",
+    "singapore airlines",
+    "qatar airways"
+   ]
+  },
+  {
+   "id": "marriott",
+   "name": "Marriott website / app",
+   "portal": "Marriott",
+   "kinds": [
+    "HOTEL"
+   ],
+   "link": "https://www.marriott.com/",
+   "words": [
+    "marriott",
+    "bonvoy"
+   ],
+   "earn": [
+    {
+     "cards": [
+      "hdfc-marriott"
+     ],
+     "kinds": [
+      "HOTEL"
+     ],
+     "pts": 8,
+     "per": 150,
+     "label": "8 points / ₹150 at Marriott"
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "name": "Other hotel website / app",
+   "kinds": [
+    "HOTEL"
+   ],
+   "words": [
+    "taj",
+    "itc hotels",
+    "accor",
+    "hyatt",
+    "hilton",
+    "ihg"
+   ]
+  },
+  {
+   "id": "irctc",
+   "name": "IRCTC",
+   "portal": "IRCTC",
+   "kinds": [
+    "TRAIN"
+   ],
+   "link": "https://www.irctc.co.in/",
+   "words": [
+    "irctc"
+   ],
+   "note": "IRCTC adds a payment gateway charge: enter it in Fee."
+  },
+  {
+   "id": "mmt",
+   "name": "MakeMyTrip",
+   "portal": "MakeMyTrip",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS",
+    "HOLIDAY"
+   ],
+   "link": "https://www.makemytrip.com/",
+   "words": [
+    "makemytrip",
+    "make my trip",
+    "mmt"
+   ],
+   "note": "Put any MyCash or bank instant discount in Discount / Other cashback."
+  },
+  {
+   "id": "cleartrip",
+   "name": "Cleartrip",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS"
+   ],
+   "link": "https://www.cleartrip.com/",
+   "words": [
+    "cleartrip"
+   ]
+  },
+  {
+   "id": "goibibo",
+   "name": "Goibibo",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS",
+    "HOLIDAY"
+   ],
+   "link": "https://www.goibibo.com/",
+   "words": [
+    "goibibo"
+   ]
+  },
+  {
+   "id": "ixigo",
+   "name": "ixigo",
+   "portal": "ixigo",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS"
+   ],
+   "link": "https://www.ixigo.com/",
+   "words": [
+    "ixigo"
+   ]
+  },
+  {
+   "id": "easemytrip",
+   "name": "EaseMyTrip",
+   "portal": "EaseMyTrip",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "FLIGHT",
+    "HOTEL",
+    "TRAIN",
+    "BUS",
+    "HOLIDAY"
+   ],
+   "link": "https://www.easemytrip.com/",
+   "words": [
+    "easemytrip",
+    "ease my trip"
+   ]
+  },
+  {
+   "id": "adanione",
+   "name": "Adani One",
+   "portal": "Adani One",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "FLIGHT"
+   ],
+   "link": "https://www.adanione.com/",
+   "words": [
+    "adani one",
+    "adanione"
+   ]
+  },
+  {
+   "id": "redbus",
+   "name": "redBus",
+   "cats": [
+    "ONLINE"
+   ],
+   "kinds": [
+    "BUS"
+   ],
+   "link": "https://www.redbus.in/",
+   "words": [
+    "redbus"
+   ]
   }
  ]
 }
