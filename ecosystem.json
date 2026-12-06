@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.t0936",
+ "version": "2026-12-06.t1050",
  "programs": [
   {
    "id": "krisflyer",
@@ -7,6 +7,7 @@
    "type": "airline",
    "inrPerMile": 1.2,
    "note": "Good for India-Singapore and onward Asia; saver awards release ~355 days out.",
+   "pooling": "Award tickets can be booked for up to 5 redemption nominees (family) from one account.",
    "awardSearch": "https://www.singaporeair.com/en_UK/in/ppsclub-krisflyer/use-miles/"
   },
   {
@@ -38,6 +39,7 @@
    "name": "British Airways Executive Club (Avios)",
    "type": "airline",
    "inrPerMile": 1.0,
+   "pooling": "Household Account: family living at one address can pool Avios.",
    "awardSearch": "https://www.britishairways.com/travel/redeem/execclub/"
   },
   {
@@ -45,6 +47,7 @@
    "name": "Qatar Privilege Club (Avios)",
    "type": "airline",
    "inrPerMile": 1.0,
+   "pooling": "Family programme: family members can pool Avios into one account.",
    "awardSearch": "https://www.qatarairways.com/en-in/Privilege-Club.html"
   },
   {
@@ -75,6 +78,7 @@
    "type": "hotel",
    "inrPerMile": 1.9,
    "note": "Fixed value: 2,000 points = EUR 40 off any Accor stay.",
+   "fixedValue": true,
    "awardSearch": "https://all.accor.com/loyalty-program/user/points/index.en.shtml"
   },
   {
@@ -96,6 +100,7 @@
    "name": "Hilton Honors",
    "type": "hotel",
    "inrPerMile": 0.35,
+   "pooling": "Points pooling: combine points with up to 10 other members, free.",
    "awardSearch": "https://www.hilton.com/en/hilton-honors/points/"
   },
   {
@@ -104,6 +109,7 @@
    "type": "airline",
    "inrPerMile": 1.0,
    "note": "1 BluChip ≈ ₹1 on IndiGo flights.",
+   "fixedValue": true,
    "awardSearch": "https://www.goindigo.in/bluchip.html"
   }
  ],
