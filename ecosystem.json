@@ -1,0 +1,1428 @@
+{
+ "version": "2026-12-06",
+ "programs": [
+  {
+   "id": "krisflyer",
+   "name": "Singapore KrisFlyer",
+   "type": "airline",
+   "inrPerMile": 1.2,
+   "note": "Good for India-Singapore and onward Asia; saver awards release ~355 days out."
+  },
+  {
+   "id": "airindia",
+   "name": "Air India Maharaja Club",
+   "type": "airline",
+   "inrPerMile": 1.0,
+   "note": "Domestic and Star Alliance awards."
+  },
+  {
+   "id": "flyingblue",
+   "name": "Air France-KLM Flying Blue",
+   "type": "airline",
+   "inrPerMile": 1.0,
+   "note": "Europe; monthly Promo Rewards."
+  },
+  {
+   "id": "finnair",
+   "name": "Finnair Plus (Avios)",
+   "type": "airline",
+   "inrPerMile": 1.0,
+   "note": "Avios can move to British Airways / Qatar Privilege Club."
+  },
+  {
+   "id": "britishairways",
+   "name": "British Airways Executive Club (Avios)",
+   "type": "airline",
+   "inrPerMile": 1.0
+  },
+  {
+   "id": "qatar",
+   "name": "Qatar Privilege Club (Avios)",
+   "type": "airline",
+   "inrPerMile": 1.0
+  },
+  {
+   "id": "turkish",
+   "name": "Turkish Miles&Smiles",
+   "type": "airline",
+   "inrPerMile": 1.2
+  },
+  {
+   "id": "united",
+   "name": "United MileagePlus",
+   "type": "airline",
+   "inrPerMile": 1.0,
+   "note": "Star Alliance awards incl. Air India, no fuel surcharges."
+  },
+  {
+   "id": "etihad",
+   "name": "Etihad Guest",
+   "type": "airline",
+   "inrPerMile": 0.8
+  },
+  {
+   "id": "accor",
+   "name": "Accor Live Limitless",
+   "type": "hotel",
+   "inrPerMile": 1.9,
+   "note": "Fixed value: 2,000 points = EUR 40 off any Accor stay."
+  },
+  {
+   "id": "marriott",
+   "name": "Marriott Bonvoy",
+   "type": "hotel",
+   "inrPerMile": 0.65
+  },
+  {
+   "id": "ihg",
+   "name": "IHG One Rewards",
+   "type": "hotel",
+   "inrPerMile": 0.45
+  },
+  {
+   "id": "hilton",
+   "name": "Hilton Honors",
+   "type": "hotel",
+   "inrPerMile": 0.35
+  }
+ ],
+ "currencies": [
+  {
+   "id": "hdfc-rp-super",
+   "name": "HDFC Reward Points (Infinia / Diners Black)",
+   "redemptions": [
+    {
+     "label": "Flights & hotels on SmartBuy (1 RP = ₹1)",
+     "inrPerPoint": 1.0,
+     "travel": true
+    },
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.3
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 1.0
+    },
+    {
+     "program": "flyingblue",
+     "ratio": 1.0
+    },
+    {
+     "program": "finnair",
+     "ratio": 1.0
+    },
+    {
+     "program": "airindia",
+     "ratio": 1.0,
+     "note": "verify"
+    },
+    {
+     "program": "accor",
+     "ratio": 0.5
+    },
+    {
+     "program": "marriott",
+     "ratio": 0.5
+    },
+    {
+     "program": "ihg",
+     "ratio": 0.5
+    }
+   ],
+   "note": "Redemption limits on Apple/Tanishq and travel changed 1 Feb 2026. Most non-core partners are 2:1."
+  },
+  {
+   "id": "hdfc-rp-regalia",
+   "name": "HDFC Reward Points (Regalia Gold)",
+   "redemptions": [
+    {
+     "label": "Flights & hotels on SmartBuy (1 RP = ₹0.50)",
+     "inrPerPoint": 0.5,
+     "travel": true
+    },
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.2
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 0.5
+    },
+    {
+     "program": "airindia",
+     "ratio": 0.5
+    },
+    {
+     "program": "flyingblue",
+     "ratio": 0.5
+    }
+   ]
+  },
+  {
+   "id": "axis-edge-miles",
+   "name": "Axis EDGE Miles (Atlas)",
+   "redemptions": [
+    {
+     "label": "Travel EDGE bookings (1 EDGE Mile = ₹1)",
+     "inrPerPoint": 1.0,
+     "travel": true
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 1.0,
+     "note": "Group B from 1 Jan 2027: 1:1 (was 1:2), cap 1,20,000 EDGE Miles/yr"
+    },
+    {
+     "program": "turkish",
+     "ratio": 1.0,
+     "note": "Group B from 1 Jan 2027: 1:1"
+    },
+    {
+     "program": "united",
+     "ratio": 1.0,
+     "note": "Group B from 1 Jan 2027: 1:1"
+    },
+    {
+     "program": "airindia",
+     "ratio": 0.5,
+     "note": "Group A from 1 Jan 2027: 2:1 (was 1:2), cap 30,000 EDGE Miles/yr"
+    },
+    {
+     "program": "flyingblue",
+     "ratio": 0.5,
+     "note": "Group A from 1 Jan 2027: 2:1"
+    },
+    {
+     "program": "britishairways",
+     "ratio": 0.5,
+     "note": "Added 2026 at 2:1"
+    },
+    {
+     "program": "finnair",
+     "ratio": 0.5,
+     "note": "Added 2026 at 2:1"
+    }
+   ],
+   "note": "Ratios here are the ones announced for 1 Jan 2027. Until 31 Dec 2026 core partners are still 1:2 within group caps. Group membership changes often: check the Travel EDGE transfer screen."
+  },
+  {
+   "id": "axis-edge-rp-burgundy",
+   "name": "Axis EDGE Reward Points (Magnus for Burgundy)",
+   "redemptions": [
+    {
+     "label": "Travel EDGE / vouchers",
+     "inrPerPoint": 0.2,
+     "travel": true
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 0.8
+    },
+    {
+     "program": "airindia",
+     "ratio": 0.8
+    },
+    {
+     "program": "united",
+     "ratio": 0.8
+    }
+   ],
+   "note": "5 EDGE RP = 4 partner miles. Annual transfer caps apply."
+  },
+  {
+   "id": "amex-mr",
+   "name": "Amex Membership Rewards",
+   "redemptions": [
+    {
+     "label": "Gold Collection vouchers (approx.)",
+     "inrPerPoint": 0.5
+    },
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.25
+    }
+   ],
+   "transfers": [
+    {
+     "program": "marriott",
+     "ratio": 1.0
+    },
+    {
+     "program": "hilton",
+     "ratio": 1.0
+    },
+    {
+     "program": "krisflyer",
+     "ratio": 0.5,
+     "note": "verify ratio"
+    }
+   ],
+   "note": "Etihad Guest left the Amex India transfer list on 1 Jul 2026."
+  },
+  {
+   "id": "hsbc-rp-travelone",
+   "name": "HSBC TravelOne Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.2
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 1.0
+    },
+    {
+     "program": "airindia",
+     "ratio": 1.0
+    },
+    {
+     "program": "britishairways",
+     "ratio": 1.0
+    },
+    {
+     "program": "accor",
+     "ratio": 0.5
+    },
+    {
+     "program": "marriott",
+     "ratio": 1.0
+    },
+    {
+     "program": "ihg",
+     "ratio": 1.0
+    }
+   ],
+   "note": "verify partner list"
+  },
+  {
+   "id": "icici-rp-emeralde",
+   "name": "ICICI Reward Points (Emeralde Private Metal)",
+   "redemptions": [
+    {
+     "label": "Flights/hotels/vouchers on iShop (1 RP = ₹1)",
+     "inrPerPoint": 1.0,
+     "travel": true
+    },
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.4
+    }
+   ]
+  },
+  {
+   "id": "marriott-direct",
+   "name": "Marriott Bonvoy points (earned directly)",
+   "transfers": [
+    {
+     "program": "marriott",
+     "ratio": 1.0
+    }
+   ]
+  },
+  {
+   "id": "scapia-coins",
+   "name": "Scapia Coins",
+   "redemptions": [
+    {
+     "label": "Flights & hotels on the Scapia app (5 coins = ₹1)",
+     "inrPerPoint": 0.2,
+     "travel": true
+    }
+   ]
+  },
+  {
+   "id": "neucoins",
+   "name": "Tata NeuCoins",
+   "redemptions": [
+    {
+     "label": "Tata Neu brands (1 NeuCoin = ₹1)",
+     "inrPerPoint": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cashback",
+   "name": "Cashback (₹)",
+   "redemptions": [
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 1.0
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hdfc-infinia",
+   "bank": "HDFC Bank",
+   "name": "Infinia Metal",
+   "network": "Visa / Mastercard",
+   "tier": "Super premium",
+   "fee": 12500,
+   "feeWaiverSpend": 1000000,
+   "currency": "hdfc-rp-super",
+   "base": {
+    "cats": [],
+    "pts": 5,
+    "per": 150,
+    "label": "5 RP / ₹150"
+   },
+   "inviteOnly": true,
+   "joiningBonusPoints": 12500,
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 25,
+     "per": 150,
+     "label": "5X on flights (hotels 10X)",
+     "cap": "smartbuy",
+     "portal": "SmartBuy"
+    },
+    {
+     "cats": [
+      "GROCERY"
+     ],
+     "pts": 5,
+     "per": 150,
+     "label": "5 RP / ₹150, 2,000 RP/month cap",
+     "cap": "grocery"
+    },
+    {
+     "cats": [
+      "UTILITIES"
+     ],
+     "pts": 5,
+     "per": 150,
+     "label": "5 RP / ₹150, capped",
+     "cap": "util"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "smartbuy",
+     "pointsPerMonth": 15000,
+     "label": "SmartBuy 15,000 RP/month (vouchers 3,000)"
+    },
+    {
+     "id": "grocery",
+     "pointsPerMonth": 2000
+    },
+    {
+     "id": "util",
+     "pointsPerMonth": 2000
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "perks": "Unlimited lounge access (primary + add-on), golf, 1:1 flights on SmartBuy.",
+   "eligibility": "Invite only; typically ₹30L+ income or ₹10L+ annual card spend.",
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card-metal-edition",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-dcb-metal",
+   "bank": "HDFC Bank",
+   "name": "Diners Club Black Metal",
+   "network": "Diners Club",
+   "tier": "Super premium",
+   "fee": 10000,
+   "feeWaiverSpend": 800000,
+   "currency": "hdfc-rp-super",
+   "base": {
+    "cats": [],
+    "pts": 5,
+    "per": 150,
+    "label": "5 RP / ₹150"
+   },
+   "joiningBonusPoints": 0,
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 25,
+     "per": 150,
+     "label": "5X on flights (hotels 10X)",
+     "cap": "smartbuy",
+     "portal": "SmartBuy"
+    },
+    {
+     "cats": [
+      "GROCERY"
+     ],
+     "pts": 5,
+     "per": 150,
+     "label": "5 RP / ₹150, 2,000 RP/month cap",
+     "cap": "grocery"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "smartbuy",
+     "pointsPerMonth": 10000,
+     "label": "SmartBuy 10,000 RP/month (vouchers 3,000)"
+    },
+    {
+     "id": "grocery",
+     "pointsPerMonth": 2000
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 400000,
+     "bonusInr": 6000,
+     "label": "Quarterly ₹1.5L spend vouchers (approx., verify)"
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "perks": "Unlimited lounges, monthly ₹1.5L milestone vouchers. Diners acceptance is weaker abroad.",
+   "eligibility": "₹1.75L+/month salary or ₹21L+ ITR (verify).",
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black-metal-edition",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-regalia-gold",
+   "bank": "HDFC Bank",
+   "name": "Regalia Gold",
+   "network": "Visa / Mastercard",
+   "tier": "Premium",
+   "fee": 2500,
+   "feeWaiverSpend": 400000,
+   "currency": "hdfc-rp-regalia",
+   "base": {
+    "cats": [],
+    "pts": 4,
+    "per": 150,
+    "label": "4 RP / ₹150"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 20,
+     "per": 150,
+     "label": "Up to 5X on SmartBuy",
+     "cap": "smartbuy",
+     "portal": "SmartBuy"
+    },
+    {
+     "cats": [
+      "GROCERY"
+     ],
+     "pts": 4,
+     "per": 150,
+     "label": "Capped",
+     "cap": "grocery"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "smartbuy",
+     "pointsPerMonth": 4000
+    },
+    {
+     "id": "grocery",
+     "pointsPerMonth": 1500
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "perks": "Lounge access, quarterly spend vouchers.",
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-atlas",
+   "bank": "Axis Bank",
+   "name": "Atlas",
+   "network": "Visa",
+   "tier": "Premium travel",
+   "fee": 5000,
+   "currency": "axis-edge-miles",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 EDGE Miles / ₹100"
+   },
+   "joiningBonusPoints": 2500,
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5 EDGE Miles / ₹100 on airlines, hotels, Travel EDGE",
+     "cap": "travel"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "travel",
+     "pointsPerMonth": 10000,
+     "label": "5X up to ₹2L travel spend a month"
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 300000,
+     "bonusPoints": 2500
+    },
+    {
+     "spend": 750000,
+     "bonusPoints": 2500
+    },
+    {
+     "spend": 1500000,
+     "bonusPoints": 5000
+    }
+   ],
+   "forexMarkupPct": 3.5,
+   "perks": "Lounge access by tier.",
+   "notes": "Transfer ratios cut from 1 Jan 2027 and annual fee doubles to ₹10,000 from 1 Jul 2027 (announced).",
+   "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-magnus-burgundy",
+   "bank": "Axis Bank",
+   "name": "Magnus for Burgundy",
+   "network": "Visa",
+   "tier": "Super premium",
+   "fee": 30000,
+   "feeWaiverSpend": 3000000,
+   "currency": "axis-edge-rp-burgundy",
+   "base": {
+    "cats": [],
+    "pts": 12,
+    "per": 200,
+    "label": "12 EDGE RP / ₹200 up to ₹1.5L a month",
+    "cap": "tier1"
+   },
+   "rules": [
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "tier1",
+     "pointsPerMonth": 9000,
+     "label": "Above ₹1.5L/month earns 35 RP / ₹200 (not modelled)"
+    }
+   ],
+   "inviteOnly": true,
+   "forexMarkupPct": 2.0,
+   "eligibility": "Axis Burgundy relationship (high balance).",
+   "source": "https://www.axisbank.com/retail/cards/credit-card/magnus-for-burgundy",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "amex-plat-travel",
+   "bank": "American Express",
+   "name": "Platinum Travel",
+   "network": "Amex",
+   "tier": "Premium travel",
+   "fee": 5000,
+   "currency": "amex-mr",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 50,
+    "label": "1 MR / ₹50"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL",
+      "INSURANCE",
+      "UTILITIES",
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 400000,
+     "bonusPoints": 10000,
+     "label": "₹4L: 10,000 MR"
+    },
+    {
+     "spend": 700000,
+     "bonusPoints": 10000,
+     "bonusInr": 20000,
+     "label": "₹7L: 10,000 MR + ₹20,000 Taj e-gift card"
+    }
+   ],
+   "forexMarkupPct": 3.5,
+   "notes": "₹1.9L milestone removed and ₹7L milestone cut from 10 Sep 2026; lounge access now needs spend.",
+   "source": "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "amex-mrcc",
+   "bank": "American Express",
+   "name": "Membership Rewards Credit Card",
+   "network": "Amex",
+   "tier": "Entry",
+   "fee": 4500,
+   "feeWaiverSpend": 150000,
+   "currency": "amex-mr",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 50,
+    "label": "1 MR / ₹50"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL",
+      "INSURANCE",
+      "UTILITIES",
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 72000,
+     "bonusPoints": 12000,
+     "label": "1,000 MR a month for 4 spends of ₹1,500 (approx.)"
+    }
+   ],
+   "notes": "Fee and waiver figures need checking.",
+   "source": "https://www.americanexpress.com/in/credit-cards/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hsbc-travelone",
+   "bank": "HSBC",
+   "name": "TravelOne",
+   "network": "Mastercard",
+   "tier": "Travel",
+   "fee": 4999,
+   "feeWaiverSpend": 800000,
+   "currency": "hsbc-rp-travelone",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL",
+      "INTERNATIONAL"
+     ],
+     "pts": 4,
+     "per": 100,
+     "label": "4 RP / ₹100 on travel and forex",
+     "cap": "accel"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "accel",
+     "pointsPerMonth": 50000
+    }
+   ],
+   "forexMarkupPct": 3.5,
+   "source": "https://www.hsbc.co.in/credit-cards/products/travelone/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "icici-emeralde-pvt",
+   "bank": "ICICI Bank",
+   "name": "Emeralde Private Metal",
+   "network": "Visa",
+   "tier": "Super premium",
+   "fee": 12499,
+   "feeWaiverSpend": 1000000,
+   "currency": "icici-rp-emeralde",
+   "base": {
+    "cats": [],
+    "pts": 6,
+    "per": 200,
+    "label": "6 RP / ₹200"
+   },
+   "rules": [
+    {
+     "cats": [
+      "GROCERY",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 6,
+     "per": 200,
+     "label": "Capped categories",
+     "cap": "caps"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "caps",
+     "pointsPerMonth": 1000
+    }
+   ],
+   "inviteOnly": true,
+   "forexMarkupPct": 2.0,
+   "source": "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-private-metal-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-marriott",
+   "bank": "HDFC Bank",
+   "name": "Marriott Bonvoy",
+   "network": "Diners Club",
+   "tier": "Co-brand hotel",
+   "fee": 3000,
+   "currency": "marriott-direct",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 150,
+    "label": "2 Bonvoy points / ₹150"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL",
+      "DINING"
+     ],
+     "pts": 4,
+     "per": 150,
+     "label": "4 points / ₹150 (8 at Marriott hotels)"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 600000,
+     "bonusInr": 15000,
+     "label": "Free night award"
+    },
+    {
+     "spend": 900000,
+     "bonusInr": 15000,
+     "label": "Free night award"
+    },
+    {
+     "spend": 1500000,
+     "bonusInr": 15000,
+     "label": "Free night award"
+    }
+   ],
+   "forexMarkupPct": 3.5,
+   "perks": "Free night award each year on renewal (worth ~₹15,000 if used well).",
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/marriott-bonvoy-hdfc-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-cashback",
+   "bank": "SBI Card",
+   "name": "Cashback",
+   "network": "Visa",
+   "tier": "Cashback",
+   "fee": 999,
+   "feeWaiverSpend": 200000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1% offline",
+    "cap": "cb"
+   },
+   "rules": [
+    {
+     "cats": [
+      "ONLINE",
+      "AMAZON",
+      "FLIPKART",
+      "TRAVEL",
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% online",
+     "cap": "cb"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "cb",
+     "pointsPerMonth": 5000,
+     "label": "₹5,000 cashback a statement"
+    }
+   ],
+   "notes": "5% only when paid online (apps/websites). Dining/grocery 5% assumes online orders.",
+   "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/cashback-sbi-card.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "icici-amazon-pay",
+   "bank": "ICICI Bank",
+   "name": "Amazon Pay",
+   "network": "Visa",
+   "tier": "Lifetime free",
+   "fee": 0,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "AMAZON"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% on Amazon (Prime)"
+    },
+    {
+     "cats": [
+      "FUEL",
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 1.99,
+   "source": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-flipkart",
+   "bank": "Axis Bank",
+   "name": "Flipkart",
+   "network": "Visa / Mastercard",
+   "tier": "Cashback",
+   "fee": 500,
+   "feeWaiverSpend": 350000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FLIPKART"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% Flipkart, 7.5% Myntra",
+     "cap": "fk"
+    },
+    {
+     "cats": [
+      "DINING"
+     ],
+     "pts": 4,
+     "per": 100,
+     "label": "4% Swiggy and preferred partners"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "fk",
+     "pointsPerMonth": 1333,
+     "label": "₹4,000 a quarter"
+    }
+   ],
+   "source": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axisbank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-swiggy",
+   "bank": "HDFC Bank",
+   "name": "Swiggy",
+   "network": "Mastercard",
+   "tier": "Cashback",
+   "fee": 500,
+   "feeWaiverSpend": 200000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "DINING"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "10% on Swiggy",
+     "cap": "sw"
+    },
+    {
+     "cats": [
+      "ONLINE",
+      "AMAZON",
+      "FLIPKART"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% online",
+     "cap": "on"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "sw",
+     "pointsPerMonth": 1500
+    },
+    {
+     "id": "on",
+     "pointsPerMonth": 1500
+    }
+   ],
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hsbc-liveplus",
+   "bank": "HSBC",
+   "name": "Live+",
+   "network": "Visa",
+   "tier": "Cashback",
+   "fee": 999,
+   "feeWaiverSpend": 200000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1.5,
+    "per": 100,
+    "label": "1.5%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "10% dining, food delivery, groceries",
+     "cap": "live"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "live",
+     "pointsPerMonth": 1000
+    }
+   ],
+   "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-airtel",
+   "bank": "Axis Bank",
+   "name": "Airtel",
+   "network": "Mastercard",
+   "tier": "Cashback",
+   "fee": 500,
+   "feeWaiverSpend": 200000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "UTILITIES"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "25% Airtel bills, 10% utilities via Airtel Thanks",
+     "cap": "util"
+    },
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "10% Swiggy, Zomato, BigBasket",
+     "cap": "food"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "util",
+     "pointsPerMonth": 500
+    },
+    {
+     "id": "food",
+     "pointsPerMonth": 500
+    }
+   ],
+   "source": "https://www.axisbank.com/retail/cards/credit-card/airtel-axis-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "tata-neu-infinity",
+   "bank": "HDFC Bank",
+   "name": "Tata Neu Infinity",
+   "network": "Visa / RuPay",
+   "tier": "Co-brand",
+   "fee": 1499,
+   "feeWaiverSpend": 300000,
+   "currency": "neucoins",
+   "base": {
+    "cats": [],
+    "pts": 1.5,
+    "per": 100,
+    "label": "1.5% NeuCoins"
+   },
+   "rules": [
+    {
+     "cats": [
+      "GROCERY",
+      "ONLINE",
+      "TRAVEL"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% on Tata Neu brands (BigBasket, Croma, Air India, Taj)",
+     "portal": "Tata Neu"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "perks": "RuPay variant earns on UPI.",
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "scapia-federal",
+   "bank": "Federal Bank",
+   "name": "Scapia",
+   "network": "Visa / RuPay",
+   "tier": "Lifetime free travel",
+   "fee": 0,
+   "currency": "scapia-coins",
+   "base": {
+    "cats": [],
+    "pts": 10,
+    "per": 100,
+    "label": "10% in Scapia Coins (~2%)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 20,
+     "per": 100,
+     "label": "20% coins on Scapia bookings",
+     "portal": "Scapia app"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 0.0,
+   "perks": "Zero forex markup; lounge access with monthly spend.",
+   "notes": "Coins only redeem for travel booked on Scapia. Verify current earn rates.",
+   "source": "https://scapia.cards/",
+   "asOf": "2026-12-06"
+  }
+ ],
+ "news": [
+  {
+   "id": "axis-atlas-2027",
+   "date": "2026-11-20",
+   "kind": "devaluation",
+   "cards": [
+    "axis-atlas"
+   ],
+   "banks": [
+    "Axis Bank"
+   ],
+   "title": "Axis Atlas: transfer ratios cut from 1 Jan 2027, fee doubles to ₹10,000 from 1 Jul 2027",
+   "summary": "Group A partners move to 2 EDGE Miles per partner mile and Group B to 1:1. If you have an award seat in view, transfer before 31 Dec 2026 at today's 1:2 (within caps). Date shown is approximate.",
+   "url": "https://livefromalounge.com/?p=45574",
+   "source": "LiveFromALounge"
+  },
+  {
+   "id": "amex-pt-sep26",
+   "date": "2026-09-10",
+   "kind": "devaluation",
+   "cards": [
+    "amex-plat-travel"
+   ],
+   "banks": [
+    "American Express"
+   ],
+   "title": "Amex Platinum Travel milestones revised from 10 Sep 2026",
+   "summary": "₹1.9L milestone (7,500 MR) removed. ₹4L still gives 10,000 MR. ₹7L now gives 10,000 MR + ₹20,000 Taj e-gift card. Lounge access needs spend.",
+   "url": "https://www.americanexpress.com/content/dam/amex/in/benefits/PlatTravel_FAQs.pdf",
+   "source": "American Express FAQ"
+  },
+  {
+   "id": "hdfc-smartbuy-jul26",
+   "date": "2026-07-01",
+   "kind": "devaluation",
+   "cards": [
+    "hdfc-infinia",
+    "hdfc-dcb-metal",
+    "hdfc-regalia-gold"
+   ],
+   "banks": [
+    "HDFC Bank"
+   ],
+   "title": "HDFC SmartBuy: gift voucher rewards capped at 3,000 RP a month",
+   "summary": "Infinia's overall SmartBuy cap stays 15,000 RP/month (Diners Black 10,000) but vouchers now have their own 3,000 RP cap. Flights and hotels unaffected.",
+   "url": "https://www.business-standard.com/finance/personal-finance/hdfc-bank-changes-smartbuy-rewards-rules-caps-benefits-rules-explained-126070100563_1.html",
+   "source": "Business Standard"
+  },
+  {
+   "id": "amex-etihad-jul26",
+   "date": "2026-07-01",
+   "kind": "partner",
+   "cards": [
+    "amex-plat-travel",
+    "amex-mrcc"
+   ],
+   "banks": [
+    "American Express"
+   ],
+   "title": "Etihad Guest removed from Amex India transfer partners",
+   "summary": "Membership Rewards can no longer move to Etihad Guest.",
+   "url": "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
+   "source": "Reports"
+  }
+ ],
+ "feeds": [
+  "https://livefromalounge.com/feed/",
+  "https://www.cardexpert.in/feed/",
+  "https://www.technofino.in/feed/"
+ ]
+}
