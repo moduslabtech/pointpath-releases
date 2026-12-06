@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.t0905",
+ "version": "2026-12-06.t0918",
  "programs": [
   {
    "id": "krisflyer",
@@ -6938,7 +6938,9 @@
    "words": [
     "scapia"
    ],
-   "note": "20% coins (5 coins = ₹1, so about 4%) on flights, hotels, trains and buses booked in the app. Put Scapia's flat instant discount in Discount. Coins you spend at checkout are not a saving: enter the price before coins."
+   "note": "20% coins (5 coins = ₹1, so about 4%) on flights, hotels, trains and buses booked in the app. Put Scapia's flat instant discount in Discount. Coins you spend at checkout are not a saving: enter the price before coins.",
+   "asOf": "2026-12-06",
+   "source": "https://www.scapia.cards/product/blog/scapia-coins"
   },
   {
    "id": "smartbuy",
@@ -7031,7 +7033,9 @@
      "cap": "smartbuy"
     }
    ],
-   "note": "Bonus points are credited weeks after the booking and share one monthly SmartBuy cap. Fares come from partners (MakeMyTrip, Cleartrip, Yatra…), so check the convenience fee at checkout."
+   "note": "Bonus points are credited weeks after the booking and share one monthly SmartBuy cap. Fares come from partners (MakeMyTrip, Cleartrip, Yatra…), so check the convenience fee at checkout.",
+   "asOf": "2026-12-06",
+   "source": "https://cardadvisor.in/articles/hdfc-smartbuy-guide"
   },
   {
    "id": "ishop",
@@ -7074,7 +7078,9 @@
      "label": "12X on hotels (approx.)"
     }
    ],
-   "note": "Multipliers vary by card and carry monthly caps; check iShop before booking."
+   "note": "Multipliers vary by card and carry monthly caps; check iShop before booking.",
+   "asOf": "2026-12-06",
+   "source": "https://www.icici.bank.in/"
   },
   {
    "id": "traveledge",
@@ -7091,7 +7097,9 @@
     "travel edge",
     "axis"
    ],
-   "note": "Atlas and Horizon earn their travel rate here."
+   "note": "Atlas and Horizon earn their travel rate here.",
+   "asOf": "2026-12-06",
+   "source": "https://www.axisbank.com/"
   },
   {
    "id": "tataneu",
@@ -7105,7 +7113,9 @@
    "words": [
     "tata neu",
     "neucoins"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.tataneu.com/"
   },
   {
    "id": "indigo",
@@ -7118,7 +7128,9 @@
    "words": [
     "indigo",
     "goindigo"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.goindigo.in/"
   },
   {
    "id": "airindia",
@@ -7131,7 +7143,9 @@
    "words": [
     "air india",
     "airindia"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.airindia.com/"
   },
   {
    "id": "airline",
@@ -7146,7 +7160,9 @@
     "emirates",
     "singapore airlines",
     "qatar airways"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": ""
   },
   {
    "id": "marriott",
@@ -7172,7 +7188,9 @@
      "per": 150,
      "label": "8 points / ₹150 at Marriott"
     }
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.marriott.com/"
   },
   {
    "id": "hotel",
@@ -7187,7 +7205,9 @@
     "hyatt",
     "hilton",
     "ihg"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": ""
   },
   {
    "id": "irctc",
@@ -7200,7 +7220,9 @@
    "words": [
     "irctc"
    ],
-   "note": "IRCTC adds a payment gateway charge: enter it in Fee."
+   "note": "IRCTC adds a payment gateway charge: enter it in Fee.",
+   "asOf": "2026-12-06",
+   "source": "https://www.irctc.co.in/"
   },
   {
    "id": "mmt",
@@ -7222,7 +7244,9 @@
     "make my trip",
     "mmt"
    ],
-   "note": "Put any MyCash or bank instant discount in Discount / Other cashback."
+   "note": "Put any MyCash or bank instant discount in Discount / Other cashback.",
+   "asOf": "2026-12-06",
+   "source": "https://www.makemytrip.com/"
   },
   {
    "id": "cleartrip",
@@ -7239,7 +7263,9 @@
    "link": "https://www.cleartrip.com/",
    "words": [
     "cleartrip"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.cleartrip.com/"
   },
   {
    "id": "goibibo",
@@ -7257,7 +7283,9 @@
    "link": "https://www.goibibo.com/",
    "words": [
     "goibibo"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.goibibo.com/"
   },
   {
    "id": "ixigo",
@@ -7275,7 +7303,9 @@
    "link": "https://www.ixigo.com/",
    "words": [
     "ixigo"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.ixigo.com/"
   },
   {
    "id": "easemytrip",
@@ -7295,7 +7325,9 @@
    "words": [
     "easemytrip",
     "ease my trip"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.easemytrip.com/"
   },
   {
    "id": "adanione",
@@ -7311,7 +7343,9 @@
    "words": [
     "adani one",
     "adanione"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.adanione.com/"
   },
   {
    "id": "redbus",
@@ -7325,7 +7359,9 @@
    "link": "https://www.redbus.in/",
    "words": [
     "redbus"
-   ]
+   ],
+   "asOf": "2026-12-06",
+   "source": "https://www.redbus.in/"
   }
  ]
 }
