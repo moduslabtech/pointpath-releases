@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.t0601",
+ "version": "2026-12-06.t0609",
  "programs": [
   {
    "id": "krisflyer",
@@ -6504,39 +6504,6 @@
  ],
  "news": [
   {
-   "id": "sbi-2026",
-   "date": "2026-04-01",
-   "kind": "devaluation",
-   "banks": [
-    "SBI Card"
-   ],
-   "cards": [
-    "sbi-cashback",
-    "sbi-simplyclick",
-    "sbi-prime",
-    "sbi-elite"
-   ],
-   "title": "SBI Card 2026: statement-credit redemptions capped, no rewards on rent for many cards",
-   "summary": "Statement-credit redemption limited to 60,000 points a month (multiples of 4,000); Cashback card earns nothing on income tax/GST; rent no longer earns points on several cards.",
-   "url": "https://www.businesstoday.in/personal-finance/banking/story/credit-card-rewards-reset-hdfc-sbi-axis-tighten-benefits-spend-linked-perks-take-centre-stage-524485-2026-04-07",
-   "source": "Business Today"
-  },
-  {
-   "id": "indusind-tiger-ai",
-   "date": "2026-06-01",
-   "kind": "partner",
-   "banks": [
-    "IndusInd"
-   ],
-   "cards": [
-    "indusind-tiger"
-   ],
-   "title": "IndusInd Tiger points now transfer to Air India at 1:1",
-   "summary": "Reported in 2026. Date shown is approximate; check IndusInd's notice.",
-   "url": "https://savesage.club/blogs/credit-card-devaluations-in-2026",
-   "source": "SaveSage"
-  },
-  {
    "id": "axis-atlas-2027",
    "date": "2026-11-20",
    "kind": "devaluation",
@@ -6598,6 +6565,39 @@
    "summary": "Membership Rewards can no longer move to Etihad Guest.",
    "url": "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
    "source": "Reports"
+  },
+  {
+   "id": "indusind-tiger-ai",
+   "date": "2026-06-01",
+   "kind": "partner",
+   "banks": [
+    "IndusInd"
+   ],
+   "cards": [
+    "indusind-tiger"
+   ],
+   "title": "IndusInd Tiger points now transfer to Air India at 1:1",
+   "summary": "Reported in 2026. Date shown is approximate; check IndusInd's notice.",
+   "url": "https://savesage.club/blogs/credit-card-devaluations-in-2026",
+   "source": "SaveSage"
+  },
+  {
+   "id": "sbi-2026",
+   "date": "2026-04-01",
+   "kind": "devaluation",
+   "banks": [
+    "SBI Card"
+   ],
+   "cards": [
+    "sbi-cashback",
+    "sbi-simplyclick",
+    "sbi-prime",
+    "sbi-elite"
+   ],
+   "title": "SBI Card 2026: statement-credit redemptions capped, no rewards on rent for many cards",
+   "summary": "Statement-credit redemption limited to 60,000 points a month (multiples of 4,000); Cashback card earns nothing on income tax/GST; rent no longer earns points on several cards.",
+   "url": "https://www.businesstoday.in/personal-finance/banking/story/credit-card-rewards-reset-hdfc-sbi-axis-tighten-benefits-spend-linked-perks-take-centre-stage-524485-2026-04-07",
+   "source": "Business Today"
   }
  ],
  "feeds": [
