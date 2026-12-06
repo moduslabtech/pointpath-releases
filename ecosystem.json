@@ -1,96 +1,110 @@
 {
- "version": "2026-12-06.t0609",
+ "version": "2026-12-06.t0649",
  "programs": [
   {
    "id": "krisflyer",
    "name": "Singapore KrisFlyer",
    "type": "airline",
    "inrPerMile": 1.2,
-   "note": "Good for India-Singapore and onward Asia; saver awards release ~355 days out."
+   "note": "Good for India-Singapore and onward Asia; saver awards release ~355 days out.",
+   "awardSearch": "https://www.singaporeair.com/en_UK/in/ppsclub-krisflyer/use-miles/"
   },
   {
    "id": "airindia",
    "name": "Air India Maharaja Club",
    "type": "airline",
    "inrPerMile": 1.0,
-   "note": "Domestic and Star Alliance awards."
+   "note": "Domestic and Star Alliance awards.",
+   "awardSearch": "https://www.airindia.com/in/en/maharaja-club.html"
   },
   {
    "id": "flyingblue",
    "name": "Air France-KLM Flying Blue",
    "type": "airline",
    "inrPerMile": 1.0,
-   "note": "Europe; monthly Promo Rewards."
+   "note": "Europe; monthly Promo Rewards.",
+   "awardSearch": "https://www.flyingblue.com/en/spend/flights"
   },
   {
    "id": "finnair",
    "name": "Finnair Plus (Avios)",
    "type": "airline",
    "inrPerMile": 1.0,
-   "note": "Avios can move to British Airways / Qatar Privilege Club."
+   "note": "Avios can move to British Airways / Qatar Privilege Club.",
+   "awardSearch": "https://www.finnair.com/in-en/finnair-plus"
   },
   {
    "id": "britishairways",
    "name": "British Airways Executive Club (Avios)",
    "type": "airline",
-   "inrPerMile": 1.0
+   "inrPerMile": 1.0,
+   "awardSearch": "https://www.britishairways.com/travel/redeem/execclub/"
   },
   {
    "id": "qatar",
    "name": "Qatar Privilege Club (Avios)",
    "type": "airline",
-   "inrPerMile": 1.0
+   "inrPerMile": 1.0,
+   "awardSearch": "https://www.qatarairways.com/en-in/Privilege-Club.html"
   },
   {
    "id": "turkish",
    "name": "Turkish Miles&Smiles",
    "type": "airline",
-   "inrPerMile": 1.2
+   "inrPerMile": 1.2,
+   "awardSearch": "https://www.turkishairlines.com/en-in/miles-and-smiles/"
   },
   {
    "id": "united",
    "name": "United MileagePlus",
    "type": "airline",
    "inrPerMile": 1.0,
-   "note": "Star Alliance awards incl. Air India, no fuel surcharges."
+   "note": "Star Alliance awards incl. Air India, no fuel surcharges.",
+   "awardSearch": "https://www.united.com/en/us/fly/mileageplus.html"
   },
   {
    "id": "etihad",
    "name": "Etihad Guest",
    "type": "airline",
-   "inrPerMile": 0.8
+   "inrPerMile": 0.8,
+   "awardSearch": "https://www.etihad.com/en-in/etihad-guest"
   },
   {
    "id": "accor",
    "name": "Accor Live Limitless",
    "type": "hotel",
    "inrPerMile": 1.9,
-   "note": "Fixed value: 2,000 points = EUR 40 off any Accor stay."
+   "note": "Fixed value: 2,000 points = EUR 40 off any Accor stay.",
+   "awardSearch": "https://all.accor.com/loyalty-program/user/points/index.en.shtml"
   },
   {
    "id": "marriott",
    "name": "Marriott Bonvoy",
    "type": "hotel",
-   "inrPerMile": 0.65
+   "inrPerMile": 0.65,
+   "awardSearch": "https://www.marriott.com/loyalty/redeem.mi"
   },
   {
    "id": "ihg",
    "name": "IHG One Rewards",
    "type": "hotel",
-   "inrPerMile": 0.45
+   "inrPerMile": 0.45,
+   "awardSearch": "https://www.ihg.com/onerewards/content/us/en/redeem"
   },
   {
    "id": "hilton",
    "name": "Hilton Honors",
    "type": "hotel",
-   "inrPerMile": 0.35
+   "inrPerMile": 0.35,
+   "awardSearch": "https://www.hilton.com/en/hilton-honors/points/"
   },
   {
    "id": "indigo",
    "name": "IndiGo BluChip",
    "type": "airline",
    "inrPerMile": 1.0,
-   "note": "1 BluChip ≈ ₹1 on IndiGo flights."
+   "note": "1 BluChip ≈ ₹1 on IndiGo flights.",
+   "awardSearch": "https://www.goindigo.in/bluchip.html"
   }
  ],
  "currencies": [
@@ -139,7 +153,8 @@
      "ratio": 0.5
     }
    ],
-   "note": "Redemption limits on Apple/Tanishq and travel changed 1 Feb 2026. Most non-core partners are 2:1."
+   "note": "Redemption limits on Apple/Tanishq and travel changed 1 Feb 2026. Most non-core partners are 2:1.",
+   "portal": "https://offers.smartbuy.hdfcbank.com/"
   },
   {
    "id": "hdfc-rp-regalia",
@@ -168,7 +183,8 @@
      "program": "flyingblue",
      "ratio": 0.5
     }
-   ]
+   ],
+   "portal": "https://offers.smartbuy.hdfcbank.com/"
   },
   {
    "id": "axis-edge-miles",
@@ -217,7 +233,8 @@
      "note": "Added 2026 at 2:1"
     }
    ],
-   "note": "Ratios here are the ones announced for 1 Jan 2027. Until 31 Dec 2026 core partners are still 1:2 within group caps. Group membership changes often: check the Travel EDGE transfer screen."
+   "note": "Ratios here are the ones announced for 1 Jan 2027. Until 31 Dec 2026 core partners are still 1:2 within group caps. Group membership changes often: check the Travel EDGE transfer screen.",
+   "portal": "https://www.axisbank.com/retail/cards/credit-card/edge-rewards"
   },
   {
    "id": "axis-edge-rp-burgundy",
@@ -243,7 +260,8 @@
      "ratio": 0.8
     }
    ],
-   "note": "5 EDGE RP = 4 partner miles. Annual transfer caps apply."
+   "note": "5 EDGE RP = 4 partner miles. Annual transfer caps apply.",
+   "portal": "https://www.axisbank.com/retail/cards/credit-card/edge-rewards"
   },
   {
    "id": "amex-mr",
@@ -273,7 +291,8 @@
      "note": "verify ratio"
     }
    ],
-   "note": "Etihad Guest left the Amex India transfer list on 1 Jul 2026."
+   "note": "Etihad Guest left the Amex India transfer list on 1 Jul 2026.",
+   "portal": "https://www.americanexpress.com/in/rewards/membership-rewards/"
   },
   {
    "id": "hsbc-rp-travelone",
@@ -310,7 +329,8 @@
      "ratio": 1.0
     }
    ],
-   "note": "verify partner list"
+   "note": "verify partner list",
+   "portal": "https://www.hsbc.co.in/credit-cards/rewards/"
   },
   {
    "id": "icici-rp-emeralde",
@@ -325,7 +345,8 @@
      "label": "Statement credit",
      "inrPerPoint": 0.4
     }
-   ]
+   ],
+   "portal": "https://www.icicibank.com/personal-banking/cards/credit-card/reward-points"
   },
   {
    "id": "marriott-direct",
@@ -335,7 +356,8 @@
      "program": "marriott",
      "ratio": 1.0
     }
-   ]
+   ],
+   "portal": ""
   },
   {
    "id": "scapia-coins",
@@ -346,7 +368,8 @@
      "inrPerPoint": 0.2,
      "travel": true
     }
-   ]
+   ],
+   "portal": "https://scapia.cards/"
   },
   {
    "id": "neucoins",
@@ -356,7 +379,8 @@
      "label": "Tata Neu brands (1 NeuCoin = ₹1)",
      "inrPerPoint": 1.0
     }
-   ]
+   ],
+   "portal": "https://www.tataneu.com/neucoins"
   },
   {
    "id": "cashback",
@@ -366,7 +390,8 @@
      "label": "Statement credit",
      "inrPerPoint": 1.0
     }
-   ]
+   ],
+   "portal": ""
   },
   {
    "id": "hdfc-cashpoints",
@@ -376,7 +401,8 @@
      "label": "Statement credit (1 CP = ₹1)",
      "inrPerPoint": 1.0
     }
-   ]
+   ],
+   "portal": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/credit-card-reward-points"
   },
   {
    "id": "hdfc-cashpoints-mb",
@@ -386,7 +412,8 @@
      "label": "Statement credit",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/credit-card-reward-points"
   },
   {
    "id": "iocl-fuelpoints",
@@ -396,7 +423,8 @@
      "label": "Free fuel at IndianOil (1 FP ≈ ₹0.96)",
      "inrPerPoint": 0.96
     }
-   ]
+   ],
+   "portal": ""
   },
   {
    "id": "indigo-6e",
@@ -413,7 +441,8 @@
      "program": "indigo",
      "ratio": 1.0
     }
-   ]
+   ],
+   "portal": "https://www.goindigo.in/bluchip.html"
   },
   {
    "id": "sbi-rp",
@@ -423,7 +452,8 @@
      "label": "Statement credit (1 RP = ₹0.25; max 60,000 RP a month)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.sbicard.com/en/personal/rewards.page"
   },
   {
    "id": "sbi-rp-airindia",
@@ -439,7 +469,8 @@
      "program": "airindia",
      "ratio": 1.0
     }
-   ]
+   ],
+   "portal": "https://www.sbicard.com/en/personal/rewards.page"
   },
   {
    "id": "sbi-travel-credits",
@@ -462,7 +493,8 @@
      "ratio": 1.0,
      "note": "verify"
     }
-   ]
+   ],
+   "portal": "https://www.sbicard.com/en/personal/rewards.page"
   },
   {
    "id": "icici-rp",
@@ -472,7 +504,8 @@
      "label": "Statement / vouchers (1 RP = ₹0.25)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.icicibank.com/personal-banking/cards/credit-card/reward-points"
   },
   {
    "id": "axis-edge-rp",
@@ -482,7 +515,8 @@
      "label": "Vouchers / Travel EDGE (1 RP = ₹0.20)",
      "inrPerPoint": 0.2
     }
-   ]
+   ],
+   "portal": "https://www.axisbank.com/retail/cards/credit-card/edge-rewards"
   },
   {
    "id": "axis-edge-rp-magnus",
@@ -508,7 +542,8 @@
      "ratio": 0.4
     }
    ],
-   "note": "5 EDGE RP = 2 partner miles; annual transfer caps."
+   "note": "5 EDGE RP = 2 partner miles; annual transfer caps.",
+   "portal": "https://www.axisbank.com/retail/cards/credit-card/edge-rewards"
   },
   {
    "id": "amex-mr-charge",
@@ -537,7 +572,8 @@
      "ratio": 1.0,
      "note": "verify"
     }
-   ]
+   ],
+   "portal": "https://www.americanexpress.com/in/rewards/membership-rewards/"
   },
   {
    "id": "yes-rp",
@@ -548,7 +584,8 @@
      "inrPerPoint": 0.25,
      "travel": true
     }
-   ]
+   ],
+   "portal": "https://www.yesrewardz.com/"
   },
   {
    "id": "idfc-rp",
@@ -558,7 +595,8 @@
      "label": "Statement / shopping (1 RP = ₹0.25)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.idfcfirstbank.com/credit-card/rewards"
   },
   {
    "id": "indusind-rp-tiger",
@@ -575,7 +613,8 @@
      "ratio": 1.0,
      "note": "Added 2026"
     }
-   ]
+   ],
+   "portal": "https://www.indusind.com/in/en/personal/cards/credit-card/rewards.html"
   },
   {
    "id": "hsbc-rp-premier",
@@ -603,7 +642,8 @@
      "program": "accor",
      "ratio": 0.5
     }
-   ]
+   ],
+   "portal": "https://www.hsbc.co.in/credit-cards/rewards/"
   },
   {
    "id": "sc-rp-ultimate",
@@ -613,7 +653,8 @@
      "label": "Statement credit (1 RP = ₹1)",
      "inrPerPoint": 1.0
     }
-   ]
+   ],
+   "portal": "https://www.sc.com/in/credit-cards/rewards/"
   },
   {
    "id": "bob-rp",
@@ -623,7 +664,8 @@
      "label": "Statement credit (1 RP = ₹0.25)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.bobcard.co.in/"
   },
   {
    "id": "onecard-rp",
@@ -633,7 +675,8 @@
      "label": "Statement credit (1 RP = ₹0.10)",
      "inrPerPoint": 0.1
     }
-   ]
+   ],
+   "portal": "https://www.getonecard.app/"
   },
   {
    "id": "axis-edge-rp-privilege",
@@ -658,7 +701,8 @@
      "ratio": 0.2
     }
    ],
-   "note": "5 EDGE RP = 1 partner point; ratios and annual limits reduced from 1 Jan 2027 (reported)."
+   "note": "5 EDGE RP = 1 partner point; ratios and annual limits reduced from 1 Jan 2027 (reported).",
+   "portal": "https://www.axisbank.com/retail/cards/credit-card/edge-rewards"
   },
   {
    "id": "axis-edge-rp-reserve",
@@ -681,7 +725,8 @@
      "ratio": 0.4,
      "note": "verify"
     }
-   ]
+   ],
+   "portal": "https://www.axisbank.com/retail/cards/credit-card/edge-rewards"
   },
   {
    "id": "kotak-rp",
@@ -691,7 +736,8 @@
      "label": "Statement / vouchers (1 RP ≈ ₹0.25)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.kotak.com/en/personal-banking/cards/credit-cards/rewards.html"
   },
   {
    "id": "au-rp",
@@ -701,7 +747,8 @@
      "label": "Statement / vouchers (1 RP = ₹0.25)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.au.bank.in/"
   },
   {
    "id": "rbl-rp",
@@ -711,7 +758,8 @@
      "label": "Vouchers (1 RP = ₹0.25)",
      "inrPerPoint": 0.25
     }
-   ]
+   ],
+   "portal": "https://www.rblbank.com/"
   },
   {
    "id": "rbl-travel-points",
@@ -722,7 +770,8 @@
      "inrPerPoint": 0.25,
      "travel": true
     }
-   ]
+   ],
+   "portal": "https://www.rblbank.com/"
   },
   {
    "id": "indusind-rp",
@@ -733,7 +782,8 @@
      "inrPerPoint": 0.5
     }
    ],
-   "note": "Value differs by card (₹0.35-₹1); approximate."
+   "note": "Value differs by card (₹0.35-₹1); approximate.",
+   "portal": "https://www.indusind.com/in/en/personal/cards/credit-card/rewards.html"
   },
   {
    "id": "indusind-avios",
@@ -747,7 +797,8 @@
      "program": "qatar",
      "ratio": 1.0
     }
-   ]
+   ],
+   "portal": ""
   },
   {
    "id": "irctc-points",
@@ -758,7 +809,8 @@
      "inrPerPoint": 1.0,
      "travel": true
     }
-   ]
+   ],
+   "portal": "https://www.irctc.co.in/"
   },
   {
    "id": "etihad-direct",
@@ -768,7 +820,8 @@
      "program": "etihad",
      "ratio": 1.0
     }
-   ]
+   ],
+   "portal": ""
   },
   {
    "id": "mmt-mycash",
@@ -779,7 +832,8 @@
      "inrPerPoint": 1.0,
      "travel": true
     }
-   ]
+   ],
+   "portal": "https://www.makemytrip.com/"
   },
   {
    "id": "adani-rewards",
@@ -790,7 +844,8 @@
      "inrPerPoint": 1.0,
      "travel": true
     }
-   ]
+   ],
+   "portal": "https://www.adanione.com/"
   }
  ],
  "cards": [
@@ -6606,5 +6661,255 @@
   "https://news.google.com/rss/search?q=credit+card+India+devaluation+OR+%22lifetime+free%22+OR+%22reward+points%22&hl=en-IN&gl=IN&ceid=IN:en",
   "https://news.google.com/rss/search?q=%22credit+card%22+eligibility+OR+upgrade+OR+launch+India+bank&hl=en-IN&gl=IN&ceid=IN:en",
   "https://www.reddit.com/r/CreditCardsIndia/new/.rss"
+ ],
+ "tips": [
+  {
+   "id": "seats-first",
+   "title": "Find the seats, then transfer",
+   "body": "Search award seats on the airline's site (or seats.aero / point.me) before moving any points. Transfers can't be undone, and points stuck in the wrong airline lose value.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Avoids the most common costly mistake"
+  },
+  {
+   "id": "transfer-bonus",
+   "title": "Wait for transfer bonuses",
+   "body": "Banks and airlines run 20-50% transfer bonuses a few times a year (e.g. Axis → Hilton 50% in Dec 2026). If your trip is months away, watch News for 'transfer bonus' and move points then.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Up to 50% more miles"
+  },
+  {
+   "id": "krisflyer-escapes",
+   "title": "KrisFlyer Spontaneous Escapes",
+   "body": "Singapore Airlines publishes discounted award seats every month (often 15-30% off) for travel in the next 1-2 months. Great for short-notice family trips from Indian cities.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [
+    "krisflyer"
+   ],
+   "cards": [],
+   "link": "https://www.singaporeair.com/en_UK/in/ppsclub-krisflyer/use-miles/spontaneous-escapes/",
+   "impact": "15-30% fewer miles"
+  },
+  {
+   "id": "flyingblue-promo",
+   "title": "Flying Blue Promo Rewards",
+   "body": "Air France-KLM discounts selected routes by 25-50% every month. Check before booking Europe awards.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [
+    "flyingblue"
+   ],
+   "cards": [],
+   "link": "https://www.flyingblue.com/en/spend/flights/promo-rewards",
+   "impact": "25-50% fewer miles"
+  },
+  {
+   "id": "avios-household",
+   "title": "Pool Avios as a family",
+   "body": "British Airways Household Accounts let up to 7 people at one address pool Avios. Combine everyone's transferred points for one family booking. Avios also move between BA, Qatar and Finnair.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [
+    "britishairways",
+    "qatar",
+    "finnair"
+   ],
+   "cards": [],
+   "link": "https://www.britishairways.com/en-in/executive-club/household-account",
+   "impact": "Reach family awards sooner"
+  },
+  {
+   "id": "seat-timing",
+   "title": "Book 11-12 months out for 4 seats",
+   "body": "Saver award seats for 4 travellers are rare close to departure. Most airlines open awards ~330-355 days ahead: set a reminder for that date.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Seats at the lowest miles price"
+  },
+  {
+   "id": "accor-fixed",
+   "title": "Accor points have a fixed value",
+   "body": "2,000 Accor points always take €40 off any Accor stay (Novotel, Ibis, Pullman, Fairmont…), with no blackout dates. Points that move to Accor are a safe fallback when award flights are scarce.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [
+    "accor"
+   ],
+   "cards": [],
+   "link": "",
+   "impact": "Guaranteed ~₹1.9 per point"
+  },
+  {
+   "id": "smartbuy-vouchers",
+   "title": "Buy brand vouchers on SmartBuy for spends you already make",
+   "body": "HDFC Infinia / Diners Black / Regalia earn accelerated points on gift vouchers bought through SmartBuy (Gyftr), e.g. Amazon, Flipkart, Swiggy, Croma. Vouchers have their own 3,000 RP/month cap since July 2026; use it every month on planned spends.",
+   "risk": "safe",
+   "currencies": [
+    "hdfc-rp-super",
+    "hdfc-rp-regalia"
+   ],
+   "programs": [],
+   "cards": [
+    "hdfc-infinia",
+    "hdfc-dcb-metal",
+    "hdfc-regalia-gold"
+   ],
+   "link": "https://offers.smartbuy.hdfcbank.com/",
+   "impact": "Up to 3X points on everyday spends"
+  },
+  {
+   "id": "smartbuy-flights",
+   "title": "Pay for flights through the bank portal",
+   "body": "Booking flights and hotels on SmartBuy (HDFC) or Travel EDGE (Axis) earns several times the base rate, and points can pay for the same booking. Compare the portal price with the airline first.",
+   "risk": "safe",
+   "currencies": [
+    "hdfc-rp-super",
+    "hdfc-rp-regalia",
+    "axis-edge-miles"
+   ],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "5-10X points on travel"
+  },
+  {
+   "id": "milestone-concentrate",
+   "title": "Concentrate spends to hit milestones",
+   "body": "Milestone bonuses (Atlas, Amex Platinum Travel, SBI Elite…) are often worth more than the base earn. Put big planned purchases (electronics, insurance where rewarded, school fees where rewarded) on the card nearest its next milestone before the card year ends.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Thousands of bonus points"
+  },
+  {
+   "id": "addon-cards",
+   "title": "Add-on cards for the family",
+   "body": "Spends on add-on cards (spouse, parents) usually count towards the main card's milestones and fee waiver, and earn the same points.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Faster milestones and waivers"
+  },
+  {
+   "id": "retention",
+   "title": "Ask for a waiver or retention offer before paying a fee",
+   "body": "A month before renewal, call or chat with the bank: ask for a fee waiver, bonus points or a lifetime-free downgrade. Many banks agree when you have good spends.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Saves the annual fee"
+  },
+  {
+   "id": "ltf-first",
+   "title": "Look for lifetime-free offers before applying",
+   "body": "Check the bank's app (pre-approved offers), your relationship manager, Paisabazaar and similar platforms: many paid cards are offered lifetime free to existing customers.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "₹500-₹5,000 saved every year"
+  },
+  {
+   "id": "referrals",
+   "title": "Use referral links (Amex and others)",
+   "body": "Amex and several banks give bonus points to the person referring and sometimes to the new member. Apply through a friend's or family member's referral link.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Thousands of bonus points"
+  },
+  {
+   "id": "before-devaluation",
+   "title": "Move points before announced cuts",
+   "body": "When a bank announces a devaluation (e.g. Axis Atlas transfer ratios from 1 Jan 2027), transfer only for a trip you can actually book; otherwise redeem at the best remaining value before the date.",
+   "risk": "safe",
+   "currencies": [
+    "axis-edge-miles"
+   ],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Keeps today's value"
+  },
+  {
+   "id": "low-value-redemptions",
+   "title": "Don't redeem for products or statement credit",
+   "body": "Catalogue products and statement credit often give ₹0.20-0.30 per point while travel transfers give ₹1+. The Redeem tab ranks every option for your points.",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Often 3-5x more value"
+  },
+  {
+   "id": "amex-gold-collection",
+   "title": "Amex: use the Gold Collection, not the catalogue",
+   "body": "For Platinum Travel and MRCC, the 18K/24K Gold Collection vouchers (Taj, Tanishq, Amazon) give far better value per point than the regular catalogue.",
+   "risk": "safe",
+   "currencies": [
+    "amex-mr"
+   ],
+   "programs": [],
+   "cards": [
+    "amex-plat-travel",
+    "amex-mrcc"
+   ],
+   "link": "https://www.americanexpress.com/in/rewards/membership-rewards/",
+   "impact": "About 2x catalogue value"
+  },
+  {
+   "id": "taxes-cash",
+   "title": "Pay award taxes with a no-forex card",
+   "body": "Award tickets still carry taxes and fuel surcharges. Pay them with a zero/low forex markup card if charged in foreign currency (Scapia, IDFC Mayura, AU Zenith+).",
+   "risk": "safe",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Saves 2-3.5% forex markup"
+  },
+  {
+   "id": "utility-apps",
+   "title": "Check exclusions before paying bills",
+   "body": "Many cards give no points on utilities, insurance, rent, wallets and government payments. The Swipe tab already routes each category to a card that still earns on it.",
+   "risk": "check_terms",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": "Avoids zero-reward spends"
+  },
+  {
+   "id": "no-manufactured",
+   "title": "What this app won't suggest",
+   "body": "Rent payments without real rent, wallet-load cycling, paying through friends for cash, or splitting purchases to dodge caps break most card terms. Banks claw back points and may close accounts.",
+   "risk": "avoid",
+   "currencies": [],
+   "programs": [],
+   "cards": [],
+   "link": "",
+   "impact": ""
+  }
  ]
 }
