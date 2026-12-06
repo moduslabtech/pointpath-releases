@@ -7,6 +7,11 @@ changes.json = {"changes": [ ... ]}, each change one of:
   {"id": "...", "date": "...", "news": {"id","date","title","summary","kind","cards":[],"banks":[],"url","source"}}
   {"id": "...", "date": "...", "program": "<programme id>", "set": {"inrPerMile": 1.1}, "source": "...", "reason": "..."}
   {"id": "...", "date": "...", "currency": "<currency id>", "set": {"transfers": [...], "note": "..."}, "source": "...", "reason": "..."}
+  {"id": "...", "date": "...", "site": "<booking site id>", "set": {"earn": [...], "note": "..."}, "source": "...", "reason": "..."}
+  {"id": "...", "date": "...", "add_site": {<full booking site object, same shape as catalogue sites>}, "source": "...", "reason": "..."}
+Booking sites (`sites`) are where a booking is paid (SmartBuy, Scapia app, iShop, airlines, OTAs) with per-kind earn rates
+(`earn`: [{"cards": [...], "kinds": ["FLIGHT"|"HOTEL"|"TRAIN"|"BUS"|"HOLIDAY"], "pts", "per", "cap", "label"}]). A card's own
+portal rate (e.g. Scapia's 20%) lives in the card's rules with "portal" set to the site's portal name.
 Paths in "set" are dotted (access.minIncome, base.pts). Lists are replaced whole. Later changes win.
 Usage:  python3 apply_changes.py ecosystem.json changes.json   (rewrites ecosystem.json in place)
 """
@@ -22,6 +27,7 @@ def apply(catalog, changes):
     cards = {c["id"]: c for c in catalog["cards"]}
     progs = {p["id"]: p for p in catalog["programs"]}
     curs = {c["id"]: c for c in catalog["currencies"]}
+    sites = {x["id"]: x for x in catalog.setdefault("sites", [])}
     news_ids = {n["id"] for n in catalog.get("news", [])}
     applied, skipped = 0, []
     for ch in sorted(changes.get("changes", []), key=lambda c: c.get("date", "")):
@@ -37,6 +43,15 @@ def apply(catalog, changes):
                 for k, v in ch["set"].items(): _set(c, k, v)
                 c["asOf"] = ch.get("date", c.get("asOf", ""))
                 if ch.get("source"): c["source"] = ch["source"] if "source" in ch["set"] else c.get("source", ch["source"])
+            elif "add_site" in ch:
+                x = ch["add_site"]; x.setdefault("asOf", ch.get("date", "")); x.setdefault("source", ch.get("source", ""))
+                if x["id"] in sites: sites[x["id"]].update(x)
+                else: catalog["sites"].append(x); sites[x["id"]] = x
+            elif "site" in ch:
+                x = sites[ch["site"]]
+                for k, v in ch["set"].items(): _set(x, k, v)
+                x["asOf"] = ch.get("date", x.get("asOf", ""))
+                if ch.get("source"): x["source"] = ch["source"]
             elif "program" in ch:
                 for k, v in ch["set"].items(): _set(progs[ch["program"]], k, v)
             elif "currency" in ch:
