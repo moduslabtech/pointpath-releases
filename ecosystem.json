@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06",
+ "version": "2026-12-06.2",
  "programs": [
   {
    "id": "krisflyer",
@@ -84,6 +84,13 @@
    "name": "Hilton Honors",
    "type": "hotel",
    "inrPerMile": 0.35
+  },
+  {
+   "id": "indigo",
+   "name": "IndiGo BluChip",
+   "type": "airline",
+   "inrPerMile": 1.0,
+   "note": "1 BluChip ≈ ₹1 on IndiGo flights."
   }
  ],
  "currencies": [
@@ -358,6 +365,273 @@
     {
      "label": "Statement credit",
      "inrPerPoint": 1.0
+    }
+   ]
+  },
+  {
+   "id": "hdfc-cashpoints",
+   "name": "HDFC CashPoints (Millennia)",
+   "redemptions": [
+    {
+     "label": "Statement credit (1 CP = ₹1)",
+     "inrPerPoint": 1.0
+    }
+   ]
+  },
+  {
+   "id": "hdfc-cashpoints-mb",
+   "name": "HDFC CashPoints (MoneyBack+)",
+   "redemptions": [
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.25
+    }
+   ]
+  },
+  {
+   "id": "iocl-fuelpoints",
+   "name": "IndianOil Fuel Points",
+   "redemptions": [
+    {
+     "label": "Free fuel at IndianOil (1 FP ≈ ₹0.96)",
+     "inrPerPoint": 0.96
+    }
+   ]
+  },
+  {
+   "id": "indigo-6e",
+   "name": "IndiGo 6E Rewards / BluChip",
+   "redemptions": [
+    {
+     "label": "IndiGo flights (1 = ₹1)",
+     "inrPerPoint": 1.0,
+     "travel": true
+    }
+   ],
+   "transfers": [
+    {
+     "program": "indigo",
+     "ratio": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sbi-rp",
+   "name": "SBI Card Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement credit (1 RP = ₹0.25; max 60,000 RP a month)",
+     "inrPerPoint": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sbi-rp-airindia",
+   "name": "Air India SBI Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.25
+    }
+   ],
+   "transfers": [
+    {
+     "program": "airindia",
+     "ratio": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sbi-travel-credits",
+   "name": "SBI Card Miles Travel Credits",
+   "redemptions": [
+    {
+     "label": "Travel bookings (1 TC = ₹1)",
+     "inrPerPoint": 1.0,
+     "travel": true
+    }
+   ],
+   "transfers": [
+    {
+     "program": "airindia",
+     "ratio": 1.0,
+     "note": "verify"
+    },
+    {
+     "program": "krisflyer",
+     "ratio": 1.0,
+     "note": "verify"
+    }
+   ]
+  },
+  {
+   "id": "icici-rp",
+   "name": "ICICI Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement / vouchers (1 RP = ₹0.25)",
+     "inrPerPoint": 0.25
+    }
+   ]
+  },
+  {
+   "id": "axis-edge-rp",
+   "name": "Axis EDGE Reward Points",
+   "redemptions": [
+    {
+     "label": "Vouchers / Travel EDGE (1 RP = ₹0.20)",
+     "inrPerPoint": 0.2
+    }
+   ]
+  },
+  {
+   "id": "axis-edge-rp-magnus",
+   "name": "Axis EDGE Reward Points (Magnus)",
+   "redemptions": [
+    {
+     "label": "Travel EDGE / vouchers",
+     "inrPerPoint": 0.2,
+     "travel": true
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 0.4
+    },
+    {
+     "program": "airindia",
+     "ratio": 0.4
+    },
+    {
+     "program": "united",
+     "ratio": 0.4
+    }
+   ],
+   "note": "5 EDGE RP = 2 partner miles; annual transfer caps."
+  },
+  {
+   "id": "amex-mr-charge",
+   "name": "Amex Membership Rewards (Platinum Charge)",
+   "redemptions": [
+    {
+     "label": "Vouchers (approx.)",
+     "inrPerPoint": 0.5
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 1.0
+    },
+    {
+     "program": "marriott",
+     "ratio": 1.0
+    },
+    {
+     "program": "hilton",
+     "ratio": 1.0
+    },
+    {
+     "program": "britishairways",
+     "ratio": 1.0,
+     "note": "verify"
+    }
+   ]
+  },
+  {
+   "id": "yes-rp",
+   "name": "YES Rewardz",
+   "redemptions": [
+    {
+     "label": "Flights / vouchers (1 RP = ₹0.25)",
+     "inrPerPoint": 0.25,
+     "travel": true
+    }
+   ]
+  },
+  {
+   "id": "idfc-rp",
+   "name": "IDFC FIRST Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement / shopping (1 RP = ₹0.25)",
+     "inrPerPoint": 0.25
+    }
+   ]
+  },
+  {
+   "id": "indusind-rp-tiger",
+   "name": "IndusInd Reward Points (Tiger)",
+   "redemptions": [
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.25
+    }
+   ],
+   "transfers": [
+    {
+     "program": "airindia",
+     "ratio": 1.0,
+     "note": "Added 2026"
+    }
+   ]
+  },
+  {
+   "id": "hsbc-rp-premier",
+   "name": "HSBC Premier Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement credit",
+     "inrPerPoint": 0.2
+    }
+   ],
+   "transfers": [
+    {
+     "program": "krisflyer",
+     "ratio": 1.0
+    },
+    {
+     "program": "britishairways",
+     "ratio": 1.0
+    },
+    {
+     "program": "marriott",
+     "ratio": 1.0
+    },
+    {
+     "program": "accor",
+     "ratio": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sc-rp-ultimate",
+   "name": "Standard Chartered Ultimate Points",
+   "redemptions": [
+    {
+     "label": "Statement credit (1 RP = ₹1)",
+     "inrPerPoint": 1.0
+    }
+   ]
+  },
+  {
+   "id": "bob-rp",
+   "name": "BOBCARD Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement credit (1 RP = ₹0.25)",
+     "inrPerPoint": 0.25
+    }
+   ]
+  },
+  {
+   "id": "onecard-rp",
+   "name": "OneCard Reward Points",
+   "redemptions": [
+    {
+     "label": "Statement credit (1 RP = ₹0.10)",
+     "inrPerPoint": 0.1
     }
    ]
   }
@@ -1353,9 +1627,1643 @@
    "notes": "Coins only redeem for travel booked on Scapia. Verify current earn rates.",
    "source": "https://scapia.cards/",
    "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-millennia",
+   "bank": "HDFC Bank",
+   "name": "Millennia",
+   "network": "Visa / Mastercard",
+   "tier": "Cashback",
+   "fee": 1000,
+   "feeWaiverSpend": 100000,
+   "currency": "hdfc-cashpoints",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1% CashPoints"
+   },
+   "rules": [
+    {
+     "cats": [
+      "AMAZON",
+      "FLIPKART",
+      "DINING"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% on Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber…",
+     "cap": "5p"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "5p",
+     "pointsPerMonth": 1000
+    }
+   ],
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/millennia-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-moneyback-plus",
+   "bank": "HDFC Bank",
+   "name": "MoneyBack+",
+   "tier": "Entry",
+   "fee": 500,
+   "feeWaiverSpend": 50000,
+   "currency": "hdfc-cashpoints-mb",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 150,
+    "label": "2 CP / ₹150"
+   },
+   "rules": [
+    {
+     "cats": [
+      "AMAZON",
+      "FLIPKART",
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 20,
+     "per": 150,
+     "label": "10X on Amazon, Flipkart, Swiggy, BigBasket, Reliance Smart",
+     "cap": "10x"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "10x",
+     "pointsPerMonth": 2500
+    }
+   ],
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/moneyback-plus",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-diners-privilege",
+   "bank": "HDFC Bank",
+   "name": "Diners Club Privilege",
+   "network": "Diners Club",
+   "tier": "Premium",
+   "fee": 2500,
+   "feeWaiverSpend": 300000,
+   "currency": "hdfc-rp-regalia",
+   "base": {
+    "cats": [],
+    "pts": 4,
+    "per": 150,
+    "label": "4 RP / ₹150"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 20,
+     "per": 150,
+     "label": "Up to 5X on SmartBuy",
+     "cap": "smartbuy",
+     "portal": "SmartBuy"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "smartbuy",
+     "pointsPerMonth": 2500
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-privilege",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-indianoil",
+   "bank": "HDFC Bank",
+   "name": "IndianOil",
+   "tier": "Fuel",
+   "fee": 500,
+   "feeWaiverSpend": 50000,
+   "currency": "iocl-fuelpoints",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 150,
+    "label": "1 FP / ₹150"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% as Fuel Points at IndianOil",
+     "cap": "fuel"
+    },
+    {
+     "cats": [
+      "GROCERY",
+      "UTILITIES"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% groceries & bills",
+     "cap": "gb"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "fuel",
+     "pointsPerMonth": 250
+    },
+    {
+     "id": "gb",
+     "pointsPerMonth": 100
+    }
+   ],
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/indianoil-hdfc-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hdfc-6e-xl",
+   "bank": "HDFC Bank",
+   "name": "6E Rewards XL (IndiGo)",
+   "tier": "Co-brand airline",
+   "fee": 2500,
+   "currency": "indigo-6e",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2% as IndiGo rewards"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% on IndiGo"
+    },
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 3,
+     "per": 100,
+     "label": "3% dining, groceries, entertainment"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "notes": "Travel 5% applies to IndiGo bookings only.",
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/6e-rewards-xl-indigo-hdfc-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "tata-neu-plus",
+   "bank": "HDFC Bank",
+   "name": "Tata Neu Plus",
+   "network": "Visa / RuPay",
+   "tier": "Co-brand",
+   "fee": 499,
+   "feeWaiverSpend": 100000,
+   "currency": "neucoins",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1% NeuCoins"
+   },
+   "rules": [
+    {
+     "cats": [
+      "GROCERY",
+      "ONLINE",
+      "TRAVEL"
+     ],
+     "pts": 2,
+     "per": 100,
+     "label": "2% on Tata Neu brands",
+     "portal": "Tata Neu"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-simplyclick",
+   "bank": "SBI Card",
+   "name": "SimplyCLICK",
+   "tier": "Entry online",
+   "fee": 499,
+   "feeWaiverSpend": 100000,
+   "currency": "sbi-rp",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1 RP / ₹100 offline"
+   },
+   "rules": [
+    {
+     "cats": [
+      "ONLINE",
+      "AMAZON",
+      "FLIPKART",
+      "TRAVEL",
+      "DINING"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5X online (10X at partner sites)",
+     "cap": "on"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "on",
+     "pointsPerMonth": 10000
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 100000,
+     "bonusInr": 500,
+     "label": "₹500 voucher at ₹1L"
+    },
+    {
+     "spend": 200000,
+     "bonusInr": 500,
+     "label": "₹500 voucher at ₹2L"
+    }
+   ],
+   "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/simplyclick-sbi-card.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-simplysave",
+   "bank": "SBI Card",
+   "name": "SimplySAVE",
+   "tier": "Entry",
+   "fee": 499,
+   "feeWaiverSpend": 100000,
+   "currency": "sbi-rp",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 150,
+    "label": "1 RP / ₹150"
+   },
+   "rules": [
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 10,
+     "per": 150,
+     "label": "10X dining, groceries, movies, departmental stores",
+     "cap": "acc"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "acc",
+     "pointsPerMonth": 10000
+    }
+   ],
+   "source": "https://www.sbicard.com/en/personal/credit-cards/shopping/simplysave-sbi-card.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-prime",
+   "bank": "SBI Card",
+   "name": "PRIME",
+   "tier": "Premium",
+   "fee": 2999,
+   "feeWaiverSpend": 300000,
+   "currency": "sbi-rp",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "10 RP / ₹100 dining, groceries, movies, departmental"
+    },
+    {
+     "cats": [
+      "UTILITIES"
+     ],
+     "pts": 20,
+     "per": 100,
+     "label": "20 RP / ₹100 utility bills (capped)",
+     "cap": "util"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "util",
+     "pointsPerMonth": 300
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 500000,
+     "bonusInr": 7000,
+     "label": "₹7,000 Yatra/Pantaloons voucher (approx.)"
+    }
+   ],
+   "source": "https://www.sbicard.com/en/personal/credit-cards/rewards/sbi-card-prime.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-elite",
+   "bank": "SBI Card",
+   "name": "ELITE",
+   "tier": "Premium",
+   "fee": 4999,
+   "feeWaiverSpend": 1000000,
+   "currency": "sbi-rp",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "5X dining, groceries, departmental stores",
+     "cap": "acc"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "acc",
+     "pointsPerMonth": 7500
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 300000,
+     "bonusPoints": 10000
+    },
+    {
+     "spend": 400000,
+     "bonusPoints": 10000
+    },
+    {
+     "spend": 500000,
+     "bonusPoints": 10000
+    },
+    {
+     "spend": 800000,
+     "bonusPoints": 15000
+    }
+   ],
+   "forexMarkupPct": 1.99,
+   "source": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-miles-elite",
+   "bank": "SBI Card",
+   "name": "Miles Elite",
+   "tier": "Travel",
+   "fee": 4999,
+   "currency": "sbi-travel-credits",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 200,
+    "label": "2 Travel Credits / ₹200"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL",
+      "INTERNATIONAL"
+     ],
+     "pts": 6,
+     "per": 200,
+     "label": "6 TC / ₹200 on travel & forex"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 500000,
+     "bonusPoints": 5000
+    },
+    {
+     "spend": 1500000,
+     "bonusPoints": 10000
+    }
+   ],
+   "forexMarkupPct": 1.99,
+   "notes": "Transfer partners and ratios need checking.",
+   "source": "https://www.sbicard.com/en/personal/credit-cards/travel/sbi-card-miles-elite.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sbi-bpcl-octane",
+   "bank": "SBI Card",
+   "name": "BPCL Octane",
+   "tier": "Fuel",
+   "fee": 1499,
+   "feeWaiverSpend": 200000,
+   "currency": "sbi-rp",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL"
+     ],
+     "pts": 25,
+     "per": 100,
+     "label": "25 RP / ₹100 at BPCL (≈7.25% with surcharge waiver)",
+     "cap": "fuel"
+    },
+    {
+     "cats": [
+      "DINING",
+      "GROCERY"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "10 RP / ₹100 dining, groceries, movies",
+     "cap": "acc"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "GOVT",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "fuel",
+     "pointsPerMonth": 2500
+    },
+    {
+     "id": "acc",
+     "pointsPerMonth": 7500
+    }
+   ],
+   "source": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "air-india-sbi-signature",
+   "bank": "SBI Card",
+   "name": "Air India Signature",
+   "tier": "Co-brand airline",
+   "fee": 4999,
+   "currency": "sbi-rp-airindia",
+   "base": {
+    "cats": [],
+    "pts": 4,
+    "per": 100,
+    "label": "4 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 10,
+     "per": 100,
+     "label": "Air India bookings (cut in 2025)"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "notes": "Rewards on Air India bookings were cut; verify current rate.",
+   "source": "https://www.sbicard.com/en/personal/credit-cards/travel/air-india-sbi-signature-credit-card.page",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "icici-coral",
+   "bank": "ICICI Bank",
+   "name": "Coral",
+   "tier": "Entry",
+   "fee": 500,
+   "feeWaiverSpend": 150000,
+   "currency": "icici-rp",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "UTILITIES",
+      "INSURANCE"
+     ],
+     "pts": 1,
+     "per": 100,
+     "label": "1 RP / ₹100"
+    },
+    {
+     "cats": [
+      "FUEL",
+      "RENT",
+      "WALLET",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "source": "https://www.icicibank.com/personal-banking/cards/credit-card/coral-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "icici-rubyx",
+   "bank": "ICICI Bank",
+   "name": "Rubyx",
+   "tier": "Premium",
+   "fee": 3000,
+   "feeWaiverSpend": 300000,
+   "currency": "icici-rp",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "INTERNATIONAL"
+     ],
+     "pts": 4,
+     "per": 100,
+     "label": "4 RP / ₹100 international"
+    },
+    {
+     "cats": [
+      "UTILITIES",
+      "INSURANCE"
+     ],
+     "pts": 1,
+     "per": 100,
+     "label": "1 RP / ₹100"
+    },
+    {
+     "cats": [
+      "FUEL",
+      "RENT",
+      "WALLET",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 3.5,
+   "source": "https://www.icicibank.com/personal-banking/cards/credit-card/rubyx-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "icici-sapphiro",
+   "bank": "ICICI Bank",
+   "name": "Sapphiro",
+   "tier": "Premium",
+   "fee": 6500,
+   "feeWaiverSpend": 600000,
+   "currency": "icici-rp",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "INTERNATIONAL"
+     ],
+     "pts": 4,
+     "per": 100,
+     "label": "4 RP / ₹100 international"
+    },
+    {
+     "cats": [
+      "UTILITIES",
+      "INSURANCE"
+     ],
+     "pts": 1,
+     "per": 100,
+     "label": "1 RP / ₹100"
+    },
+    {
+     "cats": [
+      "FUEL",
+      "RENT",
+      "WALLET",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 3.5,
+   "source": "https://www.icicibank.com/personal-banking/cards/credit-card/sapphiro-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "icici-hpcl-super-saver",
+   "bank": "ICICI Bank",
+   "name": "HPCL Super Saver",
+   "tier": "Fuel",
+   "fee": 500,
+   "feeWaiverSpend": 150000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 0.5,
+    "per": 100,
+    "label": "2 RP / ₹100 (≈0.5%)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL"
+     ],
+     "pts": 4,
+     "per": 100,
+     "label": "4% cashback at HPCL",
+     "cap": "fuel"
+    },
+    {
+     "cats": [
+      "UTILITIES",
+      "GROCERY"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% bills & groceries",
+     "cap": "ug"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "fuel",
+     "pointsPerMonth": 200
+    },
+    {
+     "id": "ug",
+     "pointsPerMonth": 100
+    }
+   ],
+   "source": "https://www.icicibank.com/personal-banking/cards/credit-card/hpcl-super-saver-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-magnus",
+   "bank": "Axis Bank",
+   "name": "Magnus",
+   "tier": "Super premium",
+   "fee": 12500,
+   "feeWaiverSpend": 2500000,
+   "currency": "axis-edge-rp-magnus",
+   "base": {
+    "cats": [],
+    "pts": 12,
+    "per": 200,
+    "label": "12 EDGE RP / ₹200 up to ₹1.5L a month",
+    "cap": "tier1"
+   },
+   "rules": [
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "tier1",
+     "pointsPerMonth": 9000
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "notes": "Devalued twice; the Burgundy variant transfers at a better 5:4.",
+   "source": "https://www.axisbank.com/retail/cards/credit-card/magnus-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-horizon",
+   "bank": "Axis Bank",
+   "name": "Horizon",
+   "tier": "Travel",
+   "fee": 3000,
+   "currency": "axis-edge-miles",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 EDGE Miles / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5 EDGE Miles / ₹100 on airlines & Travel EDGE",
+     "cap": "travel"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "travel",
+     "pointsPerMonth": 10000
+    }
+   ],
+   "notes": "Launched 2025. Verify rates and transfer groups.",
+   "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-horizon-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-ace",
+   "bank": "Axis Bank",
+   "name": "ACE",
+   "tier": "Cashback",
+   "fee": 499,
+   "feeWaiverSpend": 200000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1.5,
+    "per": 100,
+    "label": "1.5%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "UTILITIES"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% bills via Google Pay",
+     "cap": "ace"
+    },
+    {
+     "cats": [
+      "DINING"
+     ],
+     "pts": 4,
+     "per": 100,
+     "label": "4% Swiggy, Zomato, Ola",
+     "cap": "ace"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "ace",
+     "pointsPerMonth": 500
+    }
+   ],
+   "source": "https://www.axisbank.com/retail/cards/credit-card/ace-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "axis-select",
+   "bank": "Axis Bank",
+   "name": "Select",
+   "tier": "Premium",
+   "fee": 3000,
+   "feeWaiverSpend": 800000,
+   "currency": "axis-edge-rp",
+   "base": {
+    "cats": [],
+    "pts": 10,
+    "per": 200,
+    "label": "10 EDGE RP / ₹200 (approx.)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "GROCERY"
+     ],
+     "pts": 20,
+     "per": 200,
+     "label": "2X on groceries (approx.)",
+     "cap": "gr"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "gr",
+     "pointsPerMonth": 1000
+    }
+   ],
+   "notes": "Earn structure approximate; verify.",
+   "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-select-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "amex-gold-charge",
+   "bank": "American Express",
+   "name": "Gold Charge",
+   "network": "Amex",
+   "tier": "Charge",
+   "fee": 4500,
+   "currency": "amex-mr",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 50,
+    "label": "1 MR / ₹50"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL",
+      "INSURANCE",
+      "UTILITIES",
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "milestones": [
+    {
+     "spend": 72000,
+     "bonusPoints": 12000,
+     "label": "1,000 MR a month for 6 spends of ₹1,000 (approx.)"
+    }
+   ],
+   "source": "https://www.americanexpress.com/in/charge-cards/gold-card/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "amex-platinum-charge",
+   "bank": "American Express",
+   "name": "Platinum Charge",
+   "network": "Amex",
+   "tier": "Super premium",
+   "fee": 66000,
+   "currency": "amex-mr-charge",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 40,
+    "label": "1 MR / ₹40"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FUEL",
+      "INSURANCE",
+      "UTILITIES",
+      "RENT",
+      "WALLET",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "perks": "Hotel elite status, lounge access, Taj/Marriott benefits.",
+   "eligibility": "High income; fee only pays off with heavy use of hotel benefits.",
+   "source": "https://www.americanexpress.com/in/charge-cards/the-platinum-card/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "myntra-kotak",
+   "bank": "Kotak",
+   "name": "Myntra",
+   "tier": "Co-brand",
+   "fee": 500,
+   "feeWaiverSpend": 200000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1.25,
+    "per": 100,
+    "label": "1.25%"
+   },
+   "rules": [
+    {
+     "cats": [
+      "FLIPKART"
+     ],
+     "pts": 7.5,
+     "per": 100,
+     "label": "7.5% off on Myntra (not Flipkart)"
+    },
+    {
+     "cats": [
+      "DINING"
+     ],
+     "pts": 5,
+     "per": 100,
+     "label": "5% Swiggy, PVR, Cleartrip…",
+     "cap": "pref"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "pref",
+     "pointsPerMonth": 1000
+    }
+   ],
+   "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/myntra-kotak-credit-card.html",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "idfc-first-wealth",
+   "bank": "IDFC FIRST",
+   "name": "Wealth",
+   "tier": "Lifetime free",
+   "fee": 0,
+   "currency": "idfc-rp",
+   "base": {
+    "cats": [],
+    "pts": 6,
+    "per": 150,
+    "label": "≈6 RP / ₹150 (3X up to ₹20k a month, 10X above)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "UTILITIES",
+      "INSURANCE"
+     ],
+     "pts": 3,
+     "per": 150,
+     "label": "3X"
+    },
+    {
+     "cats": [
+      "FUEL",
+      "RENT",
+      "WALLET",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 1.5,
+   "notes": "Several changes in 2026; verify.",
+   "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "idfc-first-select",
+   "bank": "IDFC FIRST",
+   "name": "Select",
+   "tier": "Lifetime free",
+   "fee": 0,
+   "currency": "idfc-rp",
+   "base": {
+    "cats": [],
+    "pts": 6,
+    "per": 150,
+    "label": "≈6 RP / ₹150 (3X up to ₹20k a month, 10X above)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "UTILITIES",
+      "INSURANCE"
+     ],
+     "pts": 3,
+     "per": 150,
+     "label": "3X"
+    },
+    {
+     "cats": [
+      "FUEL",
+      "RENT",
+      "WALLET",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 1.99,
+   "notes": "Several changes in 2026; verify.",
+   "source": "https://www.idfcfirstbank.com/credit-card/select",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "indusind-tiger",
+   "bank": "IndusInd",
+   "name": "Tiger",
+   "tier": "Lifetime free",
+   "fee": 0,
+   "currency": "indusind-rp-tiger",
+   "base": {
+    "cats": [],
+    "pts": 2,
+    "per": 100,
+    "label": "2 RP / ₹100 (approx.)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 1.5,
+   "notes": "Points move to Air India 1:1 (2026). Earn rate approximate.",
+   "source": "https://www.indusind.com/in/en/personal/cards/credit-card/tiger-credit-card.html",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "yes-marquee",
+   "bank": "Yes Bank",
+   "name": "Marquee",
+   "tier": "Super premium",
+   "fee": 9999,
+   "feeWaiverSpend": 1000000,
+   "currency": "yes-rp",
+   "base": {
+    "cats": [],
+    "pts": 18,
+    "per": 200,
+    "label": "18 RP / ₹200 offline"
+   },
+   "rules": [
+    {
+     "cats": [
+      "ONLINE",
+      "AMAZON",
+      "FLIPKART",
+      "DINING",
+      "GROCERY",
+      "TRAVEL"
+     ],
+     "pts": 36,
+     "per": 200,
+     "label": "36 RP / ₹200 online"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 1.0,
+   "source": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards/yes-bank-marquee-credit-card",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "hsbc-premier",
+   "bank": "HSBC",
+   "name": "Premier",
+   "tier": "Super premium",
+   "fee": 20000,
+   "currency": "hsbc-rp-premier",
+   "base": {
+    "cats": [],
+    "pts": 3,
+    "per": 100,
+    "label": "3 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "inviteOnly": true,
+   "eligibility": "HSBC Premier relationship.",
+   "forexMarkupPct": 0.99,
+   "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sc-ultimate",
+   "bank": "Standard Chartered",
+   "name": "Ultimate",
+   "tier": "Premium",
+   "fee": 5000,
+   "currency": "sc-rp-ultimate",
+   "base": {
+    "cats": [],
+    "pts": 5,
+    "per": 150,
+    "label": "5 RP / ₹150 (1 RP = ₹1)"
+   },
+   "rules": [
+    {
+     "cats": [
+      "UTILITIES",
+      "INSURANCE"
+     ],
+     "pts": 1,
+     "per": 150,
+     "label": "Reduced"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "source": "https://www.sc.com/in/credit-cards/ultimate/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "sc-smart",
+   "bank": "Standard Chartered",
+   "name": "Smart",
+   "tier": "Cashback",
+   "fee": 499,
+   "feeWaiverSpend": 120000,
+   "currency": "cashback",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 100,
+    "label": "1% offline",
+    "cap": "off"
+   },
+   "rules": [
+    {
+     "cats": [
+      "ONLINE",
+      "AMAZON",
+      "FLIPKART",
+      "DINING",
+      "GROCERY",
+      "TRAVEL"
+     ],
+     "pts": 2,
+     "per": 100,
+     "label": "2% online",
+     "cap": "on"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "on",
+     "pointsPerMonth": 1000
+    },
+    {
+     "id": "off",
+     "pointsPerMonth": 500
+    }
+   ],
+   "source": "https://www.sc.com/in/credit-cards/smart/",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "bobcard-eterna",
+   "bank": "BOBCARD",
+   "name": "Eterna",
+   "tier": "Premium",
+   "fee": 2499,
+   "feeWaiverSpend": 250000,
+   "currency": "bob-rp",
+   "base": {
+    "cats": [],
+    "pts": 3,
+    "per": 100,
+    "label": "3 RP / ₹100"
+   },
+   "rules": [
+    {
+     "cats": [
+      "TRAVEL",
+      "DINING",
+      "ONLINE",
+      "AMAZON",
+      "FLIPKART"
+     ],
+     "pts": 15,
+     "per": 100,
+     "label": "15 RP / ₹100 travel, dining, online",
+     "cap": "acc"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT",
+      "UTILITIES",
+      "INSURANCE",
+      "EDUCATION"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "caps": [
+    {
+     "id": "acc",
+     "pointsPerMonth": 5000
+    }
+   ],
+   "forexMarkupPct": 2.0,
+   "source": "https://www.bobcard.co.in/credit-card-types/eterna",
+   "asOf": "2026-12-06"
+  },
+  {
+   "id": "onecard",
+   "bank": "OneCard",
+   "name": "OneCard",
+   "tier": "Lifetime free",
+   "fee": 0,
+   "currency": "onecard-rp",
+   "base": {
+    "cats": [],
+    "pts": 1,
+    "per": 50,
+    "label": "1 RP / ₹50"
+   },
+   "rules": [
+    {
+     "cats": [
+      "DINING",
+      "ONLINE"
+     ],
+     "pts": 5,
+     "per": 50,
+     "label": "5X on your top 2 categories each month"
+    },
+    {
+     "cats": [
+      "RENT",
+      "WALLET",
+      "FUEL",
+      "GOVT"
+     ],
+     "pts": 0,
+     "per": 100,
+     "label": "No rewards"
+    }
+   ],
+   "forexMarkupPct": 1.0,
+   "notes": "5X goes to your top 2 spend categories each month; modelled as dining + online.",
+   "source": "https://www.getonecard.app/",
+   "asOf": "2026-12-06"
   }
  ],
  "news": [
+  {
+   "id": "sbi-2026",
+   "date": "2026-04-01",
+   "kind": "devaluation",
+   "banks": [
+    "SBI Card"
+   ],
+   "cards": [
+    "sbi-cashback",
+    "sbi-simplyclick",
+    "sbi-prime",
+    "sbi-elite"
+   ],
+   "title": "SBI Card 2026: statement-credit redemptions capped, no rewards on rent for many cards",
+   "summary": "Statement-credit redemption limited to 60,000 points a month (multiples of 4,000); Cashback card earns nothing on income tax/GST; rent no longer earns points on several cards.",
+   "url": "https://www.businesstoday.in/personal-finance/banking/story/credit-card-rewards-reset-hdfc-sbi-axis-tighten-benefits-spend-linked-perks-take-centre-stage-524485-2026-04-07",
+   "source": "Business Today"
+  },
+  {
+   "id": "indusind-tiger-ai",
+   "date": "2026-06-01",
+   "kind": "partner",
+   "banks": [
+    "IndusInd"
+   ],
+   "cards": [
+    "indusind-tiger"
+   ],
+   "title": "IndusInd Tiger points now transfer to Air India at 1:1",
+   "summary": "Reported in 2026. Date shown is approximate; check IndusInd's notice.",
+   "url": "https://savesage.club/blogs/credit-card-devaluations-in-2026",
+   "source": "SaveSage"
+  },
   {
    "id": "axis-atlas-2027",
    "date": "2026-11-20",
