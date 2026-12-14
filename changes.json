@@ -56,6 +56,50 @@
    },
    "source": "https://mainlymiles.com/2026/10/19/singapore-airlines-and-scoot-krisflyer-award-prices-by-route/",
    "reason": "KrisFlyer India award prices: sources disagree, no chart added"
+  },
+  {
+   "id": "axis-magnus-burgundy-2027",
+   "date": "2026-12-14",
+   "news": {
+    "id": "axis-magnus-burgundy-2027",
+    "date": "2026-12-14",
+    "title": "Axis Magnus for Burgundy: fee rises ₹30,000 to ₹40,000 from 1 Jul 2027, phased cuts from Jan 2027",
+    "summary": "Card blogs (Live From A Lounge, CardInsider, CardExpress, Paisabazaar) report phased changes: annual transfer limit down from 10L to 7.5L EDGE points, accelerated earn above ₹1.5L/month cut from 35 to 24 points per ₹200, and Magnus/Burgundy points pooled separately from other Axis cards from 1 Apr 2027. The new transfer ratio was not confirmed. Catalogue values unchanged until effective dates; check Axis's notice.",
+    "kind": "devaluation",
+    "cards": [
+     "axis-magnus-burgundy",
+     "axis-magnus"
+    ],
+    "banks": [
+     "Axis Bank"
+    ],
+    "url": "https://livefromalounge.com/axis-bank-announces-massive-magnus-for-burgundy-devaluation-lower-rewards-reduced-miles-transfers-and-inr-40000-annual-fee-in-2027/",
+    "source": "Live From A Lounge, CardInsider, CardExpress"
+   },
+   "source": "https://livefromalounge.com/axis-bank-announces-massive-magnus-for-burgundy-devaluation-lower-rewards-reduced-miles-transfers-and-inr-40000-annual-fee-in-2027/",
+   "reason": "Axis Magnus for Burgundy: fee rises ₹30,000 to ₹40,000 from 1 Jul 2027, phased cuts from Jan 2027"
+  },
+  {
+   "id": "axis-lifetime-free-dec26",
+   "date": "2026-12-14",
+   "news": {
+    "id": "axis-lifetime-free-dec26",
+    "date": "2026-12-14",
+    "title": "Axis Bank: Privilege, My Zone and Neo cards lifetime free on offer until 31 Dec 2026",
+    "summary": "Reported by Live From A Lounge (single source, not confirmed on Axis's site): no joining or annual fee if applied for by 31 Dec 2026. Not necessarily permanent pricing; check eligibility before applying.",
+    "kind": "free_offer",
+    "cards": [
+     "axis-privilege",
+     "axis-myzone"
+    ],
+    "banks": [
+     "Axis Bank"
+    ],
+    "url": "https://livefromalounge.com/axis-bank-is-offering-some-credit-cards-lifetime-free-until-december-2026/",
+    "source": "Live From A Lounge"
+   },
+   "source": "https://livefromalounge.com/axis-bank-is-offering-some-credit-cards-lifetime-free-until-december-2026/",
+   "reason": "Axis Bank: Privilege, My Zone and Neo cards lifetime free on offer until 31 Dec 2026"
   }
  ]
 }
