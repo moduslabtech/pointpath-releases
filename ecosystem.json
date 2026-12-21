@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06.t1134",
+ "version": "2026-12-21.t0133",
  "programs": [
   {
    "id": "krisflyer",
@@ -6572,6 +6572,22 @@
   }
  ],
  "news": [
+  {
+   "id": "axis-burgundy-2027",
+   "date": "2026-12-21",
+   "title": "Axis Magnus for Burgundy: fee to ₹40,000 and lower transfer ratios reported for 2027 (details conflict)",
+   "summary": "Card blogs report an annual fee rise from ₹30,000 to ₹40,000 (reported from 1 Jul 2027), a monthly cap on accelerated EDGE RP from 1 Jan 2027, lower miles-transfer ratios from 1 Jan 2027 and no clubbing of points with other Axis cards from 1 Apr 2027. Sources disagree on the accelerated rate (one headline says 24 RP/₹200 above ₹1.5L, others a 40,000 RP monthly cap) and the exact dates, and no Axis notice could be read, so catalogue values are unchanged.",
+   "kind": "devaluation",
+   "cards": [
+    "axis-magnus-burgundy",
+    "axis-magnus"
+   ],
+   "banks": [
+    "Axis Bank"
+   ],
+   "url": "https://livefromalounge.com/axis-bank-announces-massive-magnus-for-burgundy-devaluation-lower-rewards-reduced-miles-transfers-and-inr-40000-annual-fee-in-2027/",
+   "source": "LiveFromALounge, CardInsider, Paisabazaar (blogs; unconfirmed, conflicting)"
+  },
   {
    "id": "hdfc-bizblack-dec26",
    "date": "2026-12-06",
