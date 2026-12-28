@@ -56,6 +56,65 @@
    },
    "source": "https://mainlymiles.com/2026/10/19/singapore-airlines-and-scoot-krisflyer-award-prices-by-route/",
    "reason": "KrisFlyer India award prices: sources disagree, no chart added"
+  },
+  {
+   "id": "bobcard-jan27",
+   "date": "2026-12-28",
+   "news": {
+    "id": "bobcard-jan27",
+    "date": "2026-12-28",
+    "title": "BOBCARD: from 5 Jan 2027 points earn on spend rounded down to ₹100, EMI conversions earn nothing, cashback redemption costs ₹99+GST (min 2,000 points); Eterna anniversary bonus needs ₹8L, up from ₹5L",
+    "summary": "Reported by Card Insider and PickMyCard from BOBCARD's notice; earn rates and fee waiver reportedly unchanged. Not yet checked on the BOBCARD page, so catalogue data is unchanged.",
+    "kind": "devaluation",
+    "cards": [
+     "bobcard-eterna"
+    ],
+    "banks": [
+     "BOBCARD"
+    ],
+    "url": "https://cardinsider.com/blog/bobcard-credit-card-changes-january-2027/",
+    "source": "Card Insider, PickMyCard"
+   },
+   "source": "https://cardinsider.com/blog/bobcard-credit-card-changes-january-2027/",
+   "reason": "BOBCARD: from 5 Jan 2027 points earn on spend rounded down to ₹100, EMI conversions earn nothing, cashback redemption costs ₹99+GST (min 2,000 points); Eterna anniversary bonus needs ₹8L, up from ₹5L"
+  },
+  {
+   "id": "axis-vistara-end-dec26",
+   "date": "2026-12-28",
+   "news": {
+    "id": "axis-vistara-end-dec26",
+    "date": "2026-12-28",
+    "title": "Axis Vistara co-brand cards stop working for transactions after 15 Dec 2026",
+    "summary": "Business Today and Free Press Journal report Axis Bank's Vistara, Vistara Signature and Vistara Infinite cards stopped after 15 Dec following the Air India merger. Not checked on an Axis notice; catalogue unchanged.",
+    "kind": "news",
+    "cards": [],
+    "banks": [
+     "Axis Bank"
+    ],
+    "url": "https://www.businesstoday.in/latest/trends/photo/credit-card-changes-from-december-1-to-january-1-sbi-icici-hdfc-axis-and-canara-571967-2026-12-08",
+    "source": "Business Today, Free Press Journal"
+   },
+   "source": "https://www.businesstoday.in/latest/trends/photo/credit-card-changes-from-december-1-to-january-1-sbi-icici-hdfc-axis-and-canara-571967-2026-12-08",
+   "reason": "Axis Vistara co-brand cards stop working for transactions after 15 Dec 2026"
+  },
+  {
+   "id": "amex-maharaja-ratio-conflict-dec26",
+   "date": "2026-12-28",
+   "news": {
+    "id": "amex-maharaja-ratio-conflict-dec26",
+    "date": "2026-12-28",
+    "title": "Amex MR to Air India Maharaja Club ratio: sources disagree (5:2 vs 3:1) for Platinum variants",
+    "summary": "Blogs say Centurion/Platinum get 5:2 from 8 Dec 2026, but third-party transfer tools list 3:1 for Platinum Travel/Reserve. Air India's page snippet showed no ratio table. No data change; check your card in the Amex portal.",
+    "kind": "news",
+    "cards": [],
+    "banks": [
+     "American Express"
+    ],
+    "url": "https://www.airindia.com/in/en/maharaja-club/partner-offers/american-express.html",
+    "source": "Air India page, Book1A, Card Insider (conflicting)"
+   },
+   "source": "https://www.airindia.com/in/en/maharaja-club/partner-offers/american-express.html",
+   "reason": "Amex MR to Air India Maharaja Club ratio: sources disagree (5:2 vs 3:1) for Platinum variants"
   }
  ]
 }
